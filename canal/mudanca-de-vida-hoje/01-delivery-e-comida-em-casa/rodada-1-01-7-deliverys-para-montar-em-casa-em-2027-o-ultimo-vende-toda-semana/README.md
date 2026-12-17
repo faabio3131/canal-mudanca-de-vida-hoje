@@ -1,4 +1,4 @@
-# 7 deliverys para montar em casa em 2027 (o último vende toda semana)
+# 7 opções de delivery para montar em casa em 2027 (o último vende toda semana)
 
 - Rodada: `rodada-1` · roteiro 1
 - Fonte completa: `docs/roteiros-14-negocios-casa-bairro.md`
@@ -6,8 +6,8 @@
 - Padrão: desenho narrativo, cena casando com o negócio falado, texto dentro da cena e nunca sobre o rosto, legenda karaokê, abertura de retenção.
 
 ## Imagens deste roteiro
-- ![entregador-bairro](../../../banco-imagens/delivery/entregador-bairro.svg) `banco-imagens/delivery/entregador-bairro.svg`
-- ![marmita-casa](../../../banco-imagens/delivery/marmita-casa.svg) `banco-imagens/delivery/marmita-casa.svg`
+- ![entregador-bairro](../../banco-imagens/delivery/entregador-bairro.svg) `banco-imagens/delivery/entregador-bairro.svg`
+- ![marmita-casa](../../banco-imagens/delivery/marmita-casa.svg) `banco-imagens/delivery/marmita-casa.svg`
 
 ## Cenas a gerar na produção
 Extrair cada item do roteiro-fonte e gerar cena própria no mesmo estilo; não reutilizar imagem de terceiros nem logos de plataformas.

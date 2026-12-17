@@ -13,5 +13,5 @@
 - [Automação de agenda para barbearia, salão e estética](semana-2-10-automacao-de-agenda-para-barbearia-salao-e-estetica/README.md) — imagens: app-agenda-automacao, trabalho-casa-edicao, servicos-digitais-mensais
 - [Fazer cardápio digital e pedido no WhatsApp para restaurantes pequenos](semana-2-11-fazer-cardapio-digital-e-pedido-no-whatsapp-para-restaurantes-pequenos/README.md) — imagens: ideias-app-simples, cardapio-digital-qr, servicos-digitais-mensais
 - [7 serviços digitais recorrentes para quem quer trabalhar de casa](semana-2-12-7-servicos-digitais-recorrentes-para-quem-quer-trabalhar-de-casa/README.md) — imagens: trabalho-casa-edicao, servicos-digitais-mensais
-- [Como conseguir os primeiros clientes na sua cidade sem anúncio pago](semana-2-13-como-conseguir-os-primeiros-clientes-na-sua-cidade-sem-anuncio-pago/README.md) — imagens: trabalho-casa-edicao, servicos-digitais-mensais
+- [Primeiros clientes: uma proposta para a padaria do bairro](semana-2-13-como-conseguir-os-primeiros-clientes-na-sua-cidade-sem-anuncio-pago/README.md) — imagens: trabalho-casa-edicao, servicos-digitais-mensais
 - [7 negócios digitais de bairro que quase ninguém monta direito](semana-2-14-7-negocios-digitais-de-bairro-que-quase-ninguem-monta-direito/README.md) — imagens: trabalho-casa-edicao, servicos-digitais-mensais

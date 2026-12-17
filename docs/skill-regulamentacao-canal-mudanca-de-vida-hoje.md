@@ -9,7 +9,9 @@ Documento normativo de produção. Vale para todo vídeo do canal a partir de 17
 - Duração-alvo: prova de formato 30s → vídeo de 3 min → longo de 8–10 min. Nunca pular a prova quando o formato mudar.
 
 ## 2. Roteiro
-- Abertura (0–15s) impõe a retenção: prometer que **o último item é o mais lucrativo/impactante e quase ninguém faz do jeito certo**; criar curiosidade sem clickbait falso — o último precisa cumprir a promessa.
+
+[Modelos de gravação e captação](../canal/mudanca-de-vida-hoje/producao/README.md).
+- Abra com uma ação verificável nos primeiros três segundos. Até 15 segundos, estabeleça a pergunta a responder. A conclusão entrega a prova da abertura.
 - Estrutura padrão de 7 itens: cada item com o que é, custo/investimento, quanto cobrar, a conta do que sobra, primeiro cliente e risco/cuidado. Fechar com erros comuns + plano prático (7/30 dias) + pergunta de comentário.
 - Sem promessa de ganho, cura ou renda garantida; valores são estimativas declaradas e variam por região; atividade regulada exige licença/responsável técnico e isso é dito no vídeo.
 - Pesquisa antes de roteirizar: preços, taxas de plataforma (iFood/Keeta/99Food conferir contrato vigente) e regras atuais; nunca inventar número.
@@ -24,7 +26,7 @@ Documento normativo de produção. Vale para todo vídeo do canal a partir de 17
 ## 4. Direção cinematográfica
 - Direção de arte: paleta consistente (noite/teal/âmbar/creme), personagem dentro da cena trabalhando, ambiente próspero como consequência da história.
 - Continuidade: mesmo personagem, roupa, cabelo e objeto-assinatura nas 9 cenas; arco de luz manhã → golden hour no fechamento.
-- Enquadramento variado, nunca 9 quadros iguais: abertura plano aberto de estabelecimento; itens alternando plano médio, close de mãos/produto, over-the-shoulder, detalhe da conta/ferramenta, vista aérea quando fizer sentido; **último item com o enquadramento mais heroico** (clímax visual); fechamento plano aberto emocional.
+- Enquadramento variado, nunca 9 quadros iguais: abertura plano aberto de estabelecimento; itens alternando plano médio, close de mãos/produto, over-the-shoulder, detalhe da conta/ferramenta, vista aérea quando fizer sentido; **plano mais marcante na demonstração que sustenta a abertura**; fechamento plano aberto emocional.
 - Composição: regra dos terços, profundidade em 3 planos, linha de olhar, terço inferior livre para a legenda; texto nunca sobre o rosto; sem logos/marcas de terceiros (plataformas só citadas na narração).
 - Luz cinematográfica motivada (janela, fim de tarde, luz prática), contraste com intenção; proibido visual chapado de clipart ou imagem estática com título por cima.
 - Ritmo: corte a cada ~5–8s acompanhando a frase, zoom/pan suave (máx. ~3,5% por plano), velocidade sempre 1,0× — vídeo acelerando sozinho é defeito e reprova no QA.
@@ -49,11 +51,11 @@ Documento normativo de produção. Vale para todo vídeo do canal a partir de 17
 
 ## 8. Thumbnail
 - Personagem com emoção forte + 3–4 palavras grandes, rosto livre (texto nunca sobre o rosto), contraste alto, legível em tamanho pequeno.
-- Promessa da thumbnail = promessa da abertura (último item), sem exagero que o vídeo não cumpre.
+- Promessa da thumbnail = promessa da abertura, sem exagero que o vídeo não cumpre.
 - Conferir visualmente em tamanho reduzido antes de aprovar.
 
 ## 9. Retenção
-- Gancho nos primeiros 15s, promessa do último item, micro-ganchos entre itens, cena nova por frase, pattern interrupt visual no meio (mudança de plano/escala), clímax no item 7 com plano segurado mais tempo, fechamento com payoff + pergunta de comentário.
+- Abra com a ação antes da explicação. Varie o gancho entre conta, transformação, comparação e decisão. Use uma quebra visual no meio e retome a pergunta inicial antes do CTA.
 - Nada de avatar realista estático, texto cobrindo a tela ou loop repetido: já foi rejeitado por Fabio e não viraliza.
 
 ## 10. QA visual e técnico (gate — falhou, não publica)
