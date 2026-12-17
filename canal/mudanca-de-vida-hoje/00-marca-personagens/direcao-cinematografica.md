@@ -5,7 +5,7 @@ Padrão profissional exigido por Fabio (17/12/2026): nada amador.
 Veja os [três pilotos ilustrados](../producao/README.md) para rosto, roupa, cenário e área de legenda.
 
 ## Storyboard obrigatório por roteiro
-9 cenas: abertura (gancho/retenção) + 7 itens + fechamento. Cada cena documentada em `imagens/cenas/storyboard.md`: ação, enquadramento, lente/ângulo, luz, composição, continuidade, função de retenção e transição sugerida.
+Seguir a [regulamentação](../../../docs/skill-regulamentacao-canal-mudanca-de-vida-hoje.md). Listas usam abertura + um bloco por item + fechamento. Para histórias e Shorts, organizar os planos ao redor da demonstração. Cada cena documentada em `imagens/cenas/storyboard.md`: ação, enquadramento, lente/ângulo, luz, composição, continuidade, função de retenção e transição sugerida.
 
 ## Direção de arte
 - Desenho animado narrativo brasileiro, paleta consistente (noite/teal/âmbar/creme), personagem dentro da cena agindo, nunca posando estático.
@@ -28,7 +28,7 @@ Cena nova por frase/bloco (corte ~5–8s), zoom/pan suave, micro-gancho visual n
 ## QA visual (gate antes de aprovar)
 1. Anatomia/mãos/rostos corretos; sem membros extras.
 2. Sem texto legível inventado, sem logo/marca.
-3. Continuidade de personagem e paleta entre as 9 cenas.
+3. Continuidade de personagem e paleta em todos os planos.
 4. Cada imagem casa com o item falado (negócio visível e reconhecível).
 5. Enquadramentos variados; nenhuma cena repetida disfarçada.
 6. Legenda karaokê embaixo sem cobrir rosto/ação.
