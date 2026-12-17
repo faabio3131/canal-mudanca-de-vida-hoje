@@ -2,6 +2,8 @@
 
 Padrão profissional exigido por Fabio (17/12/2026): nada amador.
 
+Veja os [três pilotos ilustrados](../producao/README.md) para rosto, roupa, cenário e área de legenda.
+
 ## Storyboard obrigatório por roteiro
 9 cenas: abertura (gancho/retenção) + 7 itens + fechamento. Cada cena documentada em `imagens/cenas/storyboard.md`: ação, enquadramento, lente/ângulo, luz, composição, continuidade, função de retenção e transição sugerida.
 
@@ -11,9 +13,9 @@ Padrão profissional exigido por Fabio (17/12/2026): nada amador.
 - Ambiente próspero como consequência da história, não estoque genérico de riqueza.
 
 ## Fotografia / enquadramento
-- Abertura: plano aberto de estabelecimento com personagem em ação e tensão visual (curiosidade pelo último item).
+- Abertura: plano aberto de estabelecimento com personagem em ação e uma ação que deixa clara a pergunta do episódio.
 - Itens: alternar plano médio, close de mãos/produto, over-the-shoulder, plano detalhe da conta/ferramenta; nunca 7 planos iguais.
-- Último item: enquadramento mais heroico, luz dourada, composição de destaque — é o clímax prometido na abertura.
+- Demonstração: enquadramento e luz guiam o olhar para o objeto ou a decisão que resolve a abertura.
 - Fechamento: plano aberto emocional, resultado/realização, respiro visual.
 - Composição: regra dos terços, profundidade (primeiro plano/meio/fundo), linhas guiando o olho; texto só dentro do mundo (quadro, placa, prancheta), nunca sobre o rosto; sem logos/marcas de terceiros.
 
@@ -21,7 +23,7 @@ Padrão profissional exigido por Fabio (17/12/2026): nada amador.
 Luz cinematográfica motivada (janela, fim de tarde, luz prática da cozinha/oficina), contraste suave, sombras com intenção; evitar luz chapada de clipart.
 
 ## Ritmo e retenção
-Cena nova por frase/bloco (corte ~5–8s), zoom/pan suave, micro-gancho visual no fim de cada item apontando para o próximo; abertura impõe que o último é o mais lucrativo/impactante e quase ninguém faz.
+Cena nova por frase/bloco (corte ~5–8s), zoom/pan suave, micro-gancho visual no fim de cada item apontando para o próximo; a primeira imagem antecipa uma demonstração concreta, que a edição fecha antes da pergunta final.
 
 ## QA visual (gate antes de aprovar)
 1. Anatomia/mãos/rostos corretos; sem membros extras.

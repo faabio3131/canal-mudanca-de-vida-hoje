@@ -12,7 +12,7 @@ Atualizado em 17/12/2026 (America/Sao_Paulo), por decisão do Fabio.
 ## Personagens e voz
 
 - **Manhã — Mestre Faísca:** raposa mentor ilustrada, personagem-marca do canal.
-- **Tarde — jovem ilustrado:** mesmo fluxo visual; ambientes prósperos (casa moderna, escritório, varanda) como consequência na cena, não estoque genérico de riqueza.
+- **Tarde — jovem ilustrado:** mesmo fluxo visual; apresentador 2D em cenário ligado à ação do episódio, com continuidade de rosto e figurino.
 - **Voz:** mentor claro (amostra 3 escolhida pelo Fabio em 16/12/2026), gerada gratuitamente, sem plano pago e sem clonar exatamente voz de terceiro.
 - Música de fundo baixa sob a voz, com ducking.
 
@@ -26,16 +26,20 @@ Referências estudadas em 17/12/2026 (Shiro O Estrategista, Nog No Azul, Finanç
 4. **Legenda karaokê** embaixo, palavra acendendo, sincronizada com a narração.
 5. **Cena própria para cada item** do tema (ex.: lava-rápido mostra lava-rápido; marmitaria mostra marmitaria).
 6. **Riqueza/realização como consequência na cena**, alternando com o personagem falando/agindo.
-7. **Retenção na abertura:** impor logo no início que o último item é o mais lucrativo/importante e quase ninguém faz/percebe, para segurar até o fim.
+7. **Retenção na abertura:** mostrar a decisão, o erro ou a prova nos primeiros segundos. Retomar o mesmo objeto ou pergunta no fechamento.
 8. Estrutura de lista: critério/método antes da lista; por item — custo, quanto cobrar, conta, primeiro cliente, cuidado/risco; fechar com erros comuns, plano prático e CTA de comentário.
 9. Thumbnail: personagem + texto grande fora do rosto.
 10. Prova curta (30s) antes de formato novo; aprovada a prova, vídeo de ~3 min; depois o longo de 8–10 min no mesmo fluxo.
+
+## Produção revisada
+
+[Preparação dos três pilotos e fichas revisadas](../canal/mudanca-de-vida-hoje/producao/README.md). A grade desta página registra o planejamento anterior.
 
 ## Temas
 
 ### Em produção / grade atual
 
-- **7 negócios de bairro que dá para montar** (o último quase ninguém faz): higienização de sofá domicílio; marmitaria/hamburgueria em casa; lava-rápido/estética auto domicílio; banho/tosa + pet sitter; marido de aluguel; conserto de celular com coleta; **controle de pragas com contrato para comércios** (último, mais lucrativo, barreira de licença sanitária + responsável técnico).
+- **7 negócios de bairro que dá para montar** (o último quase ninguém faz): higienização de sofá domicílio; marmitaria/hamburgueria em casa; lava-rápido/estética auto domicílio; banho/tosa + pet sitter; marido de aluguel; conserto de celular com coleta; **controle de pragas com contrato para comércios** (tema com regularização específica para conferir antes de gravar).
 - **7 gastos invisíveis que comem seu salário** (o último quase ninguém percebe): assinaturas, parcelinhas, delivery por impulso, plano acima do uso, tarifa/juros, comprar para impressionar, falta de reserva. Roteiro pronto para 18/12 16h, aguardando aprovação/produção.
 
 ### Banco de temas (estudar/pesquisar antes de produzir)

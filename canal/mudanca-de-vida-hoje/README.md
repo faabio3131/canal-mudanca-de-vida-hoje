@@ -1,5 +1,6 @@
 # Mudança de Vida Hoje — estrutura por tema e roteiro
 
+- [Produção revisada e três pilotos](producao/README.md)
 - `00-marca-personagens/` manhã Faísca e tarde jovem
 - `01-delivery-e-comida-em-casa/`
 - `02-servicos-de-bairro/`
