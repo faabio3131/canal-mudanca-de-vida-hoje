@@ -37,8 +37,8 @@
       "title": "Sobrou dinheiro depois do Natal? Organize janeiro em 4 passos",
       "thumbnail_text": "JANEIRO SEM SUSTO",
       "planned_publish_at": "2026-12-26T07:00:00-03:00",
-      "state": "script_outline",
-      "asset_sha256": null,
+      "state": "rendered_review_pending",
+      "asset_sha256": "0d0d2d99087fd0beb3fda58e9fef58f10934ce2a4c8e86a218bc78d2ee09454d",
       "studio_video_id": null,
       "publish_authorized": false
     },
@@ -48,8 +48,8 @@
       "title": "O teste de 10 minutos antes de gastar no pós-Natal",
       "thumbnail_text": "ANTES DE COMPRAR",
       "planned_publish_at": "2026-12-26T16:00:00-03:00",
-      "state": "script_draft",
-      "asset_sha256": null,
+      "state": "rendered_review_pending",
+      "asset_sha256": "e08aac3419ee6ebc3fb8511cb6f38e3b95327e13b707171ed40690bb777cd579",
       "studio_video_id": null,
       "publish_authorized": false
     },
