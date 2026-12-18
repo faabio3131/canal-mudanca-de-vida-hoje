@@ -1,0 +1,21 @@
+{
+  "status": "PASS_TECNICO",
+  "file": "EP001-master-3840x2160.mp4",
+  "bytes": 246545671,
+  "sha256": "fe6f0cd5a41ca5ef84be1051bf40877c4bfb1f3c4b7c7d1d7deb0874cbed153c",
+  "duration": 603.958333,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "pix_fmt": "yuvj420p",
+  "color_range": "pc",
+  "fps": 24,
+  "frames": 14495,
+  "cuts": 107,
+  "cues": 215,
+  "lufs": -16.09,
+  "dbtp": -4.21,
+  "decoded": true,
+  "human_review": "PENDENTE"
+}
