@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "channel": "Mudança de Vida Hoje",
+  "timezone": "America/Sao_Paulo",
+  "mode": "planning_only",
+  "preserved": {
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "confirmed_studio_count": 14
+  },
+  "items": [
+    {
+      "id": "EP001",
+      "kind": "long",
+      "title": "8 negócios para começar depois dos 40 e como conseguir o primeiro cliente",
+      "thumbnail_text": "DEPOIS DOS 40",
+      "planned_publish_at": "2026-12-25T07:00:00-03:00",
+      "state": "approved_review_upload_pending",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S01",
+      "kind": "short",
+      "title": "3 ativos que você já tem depois dos 40",
+      "thumbnail_text": "VOCÊ JÁ TEM",
+      "planned_publish_at": "2026-12-25T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP002",
+      "kind": "long",
+      "title": "Sobrou dinheiro depois do Natal? Organize janeiro em 4 passos",
+      "thumbnail_text": "JANEIRO SEM SUSTO",
+      "planned_publish_at": "2026-12-26T07:00:00-03:00",
+      "state": "rendered_review_pending",
+      "asset_sha256": "0d0d2d99087fd0beb3fda58e9fef58f10934ce2a4c8e86a218bc78d2ee09454d",
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S02",
+      "kind": "short",
+      "title": "O teste de 10 minutos antes de gastar no pós-Natal",
+      "thumbnail_text": "ANTES DE COMPRAR",
+      "planned_publish_at": "2026-12-26T16:00:00-03:00",
+      "state": "rendered_review_pending",
+      "asset_sha256": "e08aac3419ee6ebc3fb8511cb6f38e3b95327e13b707171ed40690bb777cd579",
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP003",
+      "kind": "long",
+      "title": "Como vender salgados por encomenda sem aceitar mais pedidos do que cabe no forno",
+      "thumbnail_text": "O FORNO AGUENTA?",
+      "planned_publish_at": "2026-12-27T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S03",
+      "kind": "short",
+      "title": "100 salgados: a conta que vem antes do preço",
+      "thumbnail_text": "100 SALGADOS?",
+      "planned_publish_at": "2026-12-27T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP004",
+      "kind": "long",
+      "title": "7 serviços para condomínios: como organizar uma rota que não desperdiça seu dia",
+      "thumbnail_text": "UMA RUA 3 VISITAS",
+      "planned_publish_at": "2026-12-28T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S04",
+      "kind": "short",
+      "title": "A visita de R$ 80 que pode render menos por hora",
+      "thumbnail_text": "A VISITA TAMBÉM CUSTA",
+      "planned_publish_at": "2026-12-28T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP005",
+      "kind": "long",
+      "title": "Brownie na loja: vender para revenda ou deixar em consignação?",
+      "thumbnail_text": "QUEM FICA COM A SOBRA?",
+      "planned_publish_at": "2026-12-29T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S05",
+      "kind": "short",
+      "title": "10 brownies entregues não são 10 vendidos",
+      "thumbnail_text": "DOIS VOLTARAM",
+      "planned_publish_at": "2026-12-29T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP006",
+      "kind": "long",
+      "title": "Como conseguir seu primeiro cliente de serviços digitais pelo celular",
+      "thumbnail_text": "SÓ COM O CELULAR?",
+      "planned_publish_at": "2026-12-30T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S06",
+      "kind": "short",
+      "title": "Uma amostra vale mais que uma promessa",
+      "thumbnail_text": "MOSTRE NA TELA",
+      "planned_publish_at": "2026-12-30T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP007",
+      "kind": "long",
+      "title": "Antes de 2027: 7 decisões para começar o ano com um plano realista",
+      "thumbnail_text": "NÃO REPITA O ANO",
+      "planned_publish_at": "2026-12-31T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S07",
+      "kind": "short",
+      "title": "Uma decisão de 2027 que cabe em 15 minutos",
+      "thumbnail_text": "COMECE PEQUENO",
+      "planned_publish_at": "2026-12-31T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP008",
+      "kind": "long",
+      "title": "Meta de R$ 10 mil em casal: como montar um plano sem apertar despesas essenciais",
+      "thumbnail_text": "R$ 10 MIL A DOIS?",
+      "planned_publish_at": "2027-01-01T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S08",
+      "kind": "short",
+      "title": "Como dividir a meta de R$ 10 mil em casal",
+      "thumbnail_text": "A META CABE?",
+      "planned_publish_at": "2027-01-01T16:00:00-03:00",
+      "state": "existing_asset_review_pending",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP009",
+      "kind": "long",
+      "title": "Agenda online: o pequeno erro que pode fazer uma loja perder duas reservas",
+      "thumbnail_text": "DUAS PESSOAS UMA VAGA",
+      "planned_publish_at": "2027-01-02T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S09",
+      "kind": "short",
+      "title": "Duas reservas no mesmo horário: quem recebe confirmação?",
+      "thumbnail_text": "UMA VAGA SÓ",
+      "planned_publish_at": "2027-01-02T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP010",
+      "kind": "long",
+      "title": "Quanto cobrar para editar 12 vídeos curtos por mês? Faça a conta das horas",
+      "thumbnail_text": "CONTE AS REVISÕES",
+      "planned_publish_at": "2027-01-03T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S10",
+      "kind": "short",
+      "title": "12 vídeos de 30 segundos não levam 6 minutos para editar",
+      "thumbnail_text": "TEMPO DE EDIÇÃO",
+      "planned_publish_at": "2027-01-03T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP011",
+      "kind": "long",
+      "title": "Marmitas por assinatura: o que muda quando a rota tem cinco entregas?",
+      "thumbnail_text": "A QUINTA PARADA",
+      "planned_publish_at": "2027-01-04T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S11",
+      "kind": "short",
+      "title": "A rota que reduz a sobra de cinco marmitas",
+      "thumbnail_text": "O FRETE MUDA TUDO",
+      "planned_publish_at": "2027-01-04T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP012",
+      "kind": "long",
+      "title": "Assistente virtual: 7 tarefas para começar com um pequeno comércio",
+      "thumbnail_text": "O QUE FICOU PENDENTE?",
+      "planned_publish_at": "2027-01-05T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S12",
+      "kind": "short",
+      "title": "O relatório de fim de turno de uma assistente virtual",
+      "thumbnail_text": "O QUE FALTOU?",
+      "planned_publish_at": "2027-01-05T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP013",
+      "kind": "long",
+      "title": "O cliente tirou a cebola: como testar um cardápio digital do QR ao pedido",
+      "thumbnail_text": "O PEDIDO VEIO CERTO?",
+      "planned_publish_at": "2027-01-06T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S13",
+      "kind": "short",
+      "title": "Seu cardápio digital passou no teste da cebola?",
+      "thumbnail_text": "SEM CEBOLA?",
+      "planned_publish_at": "2027-01-06T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "EP014",
+      "kind": "long",
+      "title": "Seu salário cai em duas datas? Organize as contas sem perder os vencimentos",
+      "thumbnail_text": "FALTOU NO DIA 10",
+      "planned_publish_at": "2027-01-07T07:00:00-03:00",
+      "state": "script_outline",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    },
+    {
+      "id": "S14",
+      "kind": "short",
+      "title": "Seu orçamento fecha no mês, mas falta dinheiro no dia 10",
+      "thumbnail_text": "O DIA 10 CHEGOU",
+      "planned_publish_at": "2027-01-07T16:00:00-03:00",
+      "state": "script_draft",
+      "asset_sha256": null,
+      "studio_video_id": null,
+      "publish_authorized": false
+    }
+  ]
+}
