@@ -59,13 +59,13 @@ def video(texts,out,art_ids,vertical=False):
   img=root/'artes'/f'{art:02}.png'
   # pre-scale to high resolution, crop to aspect ratio before pan
   zoom="1.025+0.075*(1-cos(2*PI*on/192))/2"
-  if vertical: pre="scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840"
+  if vertical: pre=f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840:(iw-ow)*{[.92,.25,.42][i]}:0"
   else: pre="scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440"
   vf=f"{pre},zoompan=z='{zoom}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={frames}:s={w}x{h}:fps={fps},format=yuv420p"
   run(['-i',img,'-vf',vf,'-frames:v',frames,'-an','-c:v','libx264','-preset','ultrafast','-crf','24','-threads','4',target]);print('cena',i,flush=True)
  con=root/f'{out}-concat.txt';con.write_text('\n'.join(f"file '{p.name}'" for p in pieces)+'\n')
  srt=root/f'{out}.srt';style="FontName=DejaVu Sans,FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H0015191C,BorderStyle=1,Outline=2,Shadow=1,MarginV=20,Alignment=2"
- if vertical:style="FontName=DejaVu Sans,FontSize=21,PrimaryColour=&H00FFFFFF,OutlineColour=&H0015191C,BorderStyle=1,Outline=2,Shadow=1,MarginV=48,Alignment=2"
+ if vertical:style="FontName=DejaVu Sans,FontSize=12,PrimaryColour=&H00FFFFFF,OutlineColour=&H0015191C,BorderStyle=1,Outline=2,Shadow=1,MarginV=37,Alignment=2"
  final=root/f'{out}.mp4'
  af="[1:a]volume=1.2[v];[2:a]volume=0.40[m];[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=9[a]"
  run(['-f','concat','-safe','0','-i',con,'-i',root/f'{out}-voz.wav','-i',root/f'{out}-trilha.wav','-vf',f"subtitles={srt}:force_style='{style}'",'-filter_complex',af,'-map','0:v','-map','[a]','-c:v','libx264','-preset','veryfast','-crf','20','-threads','4','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest',final])
