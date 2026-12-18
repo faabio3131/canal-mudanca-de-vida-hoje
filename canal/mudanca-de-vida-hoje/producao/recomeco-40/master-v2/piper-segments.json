@@ -1,0 +1,1640 @@
+{
+  "segments": [
+    {
+      "sec": 0,
+      "para": 0,
+      "title": "O pedido que ninguém anotou",
+      "text": "Na segunda-feira, Ricardo perdeu o emprego. Na terça, entrou na padaria e ouviu uma pergunta que mudaria o jeito como ele procurava trabalho. Cadê o bolo da minha mãe?",
+      "start": 0.0,
+      "end": 9.454125,
+      "cues": [
+        {
+          "text": "Na segunda-feira, Ricardo perdeu o emprego.",
+          "start": 0.0,
+          "end": 2.399375
+        },
+        {
+          "text": "Na terça, entrou na padaria e ouviu uma pergunta",
+          "start": 2.599375,
+          "end": 5.401604166666667
+        },
+        {
+          "text": "que mudaria o jeito como ele procurava trabalho.",
+          "start": 5.521604166666667,
+          "end": 7.75775
+        },
+        {
+          "text": "Cadê o bolo da minha mãe?",
+          "start": 7.95775,
+          "end": 9.254125
+        }
+      ]
+    },
+    {
+      "sec": 0,
+      "para": 1,
+      "title": "O pedido que ninguém anotou",
+      "text": "A cliente mostrou o celular. Ali estavam o sabor, a data e um coração vermelho que alguém tinha mandado em resposta. Na cozinha, ninguém sabia do bolo.",
+      "start": 9.584125,
+      "end": 18.9351875,
+      "cues": [
+        {
+          "text": "A cliente mostrou o celular.",
+          "start": 9.584125,
+          "end": 11.175291666666666
+        },
+        {
+          "text": "Ali estavam o sabor, a data e um coração vermelho",
+          "start": 11.375291666666667,
+          "end": 14.436979166666667
+        },
+        {
+          "text": "que alguém tinha mandado em resposta.",
+          "start": 14.556979166666666,
+          "end": 16.49191666666667
+        },
+        {
+          "text": "Na cozinha, ninguém sabia do bolo.",
+          "start": 16.691916666666668,
+          "end": 18.7351875
+        }
+      ]
+    },
+    {
+      "sec": 0,
+      "para": 2,
+      "title": "O pedido que ninguém anotou",
+      "text": "Ricardo tinha cinquenta e três anos. Passou vinte e sete deles cuidando de pedidos numa fábrica. E ainda assim, naquela manhã, demorou a perceber o que poderia oferecer à dona da padaria.",
+      "start": 19.0651875,
+      "end": 30.1221875,
+      "cues": [
+        {
+          "text": "Ricardo tinha cinquenta e três anos.",
+          "start": 19.0651875,
+          "end": 21.102395833333333
+        },
+        {
+          "text": "Passou vinte e sete deles cuidando de pedidos numa fábrica.",
+          "start": 21.302395833333332,
+          "end": 24.5915625
+        },
+        {
+          "text": "E ainda assim, naquela manhã, demorou a perceber o",
+          "start": 24.7915625,
+          "end": 27.788895833333335
+        },
+        {
+          "text": "que poderia oferecer à dona da padaria.",
+          "start": 27.908895833333332,
+          "end": 29.9221875
+        }
+      ]
+    },
+    {
+      "sec": 0,
+      "para": 3,
+      "title": "O pedido que ninguém anotou",
+      "text": "Essa história é fictícia. Mas a pergunta vale pra você. Que problema você percebe antes de todo mundo, de tanto ter resolvido aquilo na vida?",
+      "start": 30.2521875,
+      "end": 38.43770833333333,
+      "cues": [
+        {
+          "text": "Essa história é fictícia.",
+          "start": 30.2521875,
+          "end": 31.614791666666665
+        },
+        {
+          "text": "Mas a pergunta vale pra você.",
+          "start": 31.814791666666668,
+          "end": 33.551125
+        },
+        {
+          "text": "Que problema você percebe antes de todo mundo,",
+          "start": 33.751125,
+          "end": 36.0918125
+        },
+        {
+          "text": "de tanto ter resolvido aquilo na vida?",
+          "start": 36.2118125,
+          "end": 38.23770833333333
+        }
+      ]
+    },
+    {
+      "sec": 0,
+      "para": 4,
+      "title": "O pedido que ninguém anotou",
+      "text": "Hoje você vai conhecer oito negócios pra testar depois dos quarenta. Na última ideia, a gente volta à padaria. E você vai descobrir por que Ricardo riscou a primeira linha da proposta dele.",
+      "start": 38.567708333333336,
+      "end": 48.69660416666667,
+      "cues": [
+        {
+          "text": "Hoje você vai conhecer oito negócios pra testar depois dos quarenta.",
+          "start": 38.567708333333336,
+          "end": 42.015875
+        },
+        {
+          "text": "Na última ideia, a gente volta à padaria.",
+          "start": 42.215875,
+          "end": 44.435604166666664
+        },
+        {
+          "text": "E você vai descobrir por que Ricardo riscou a primeira linha da proposta dele.",
+          "start": 44.63560416666667,
+          "end": 48.496604166666664
+        }
+      ]
+    },
+    {
+      "sec": 1,
+      "para": 0,
+      "title": "Antes de escolher",
+      "text": "Pegue uma folha e divida em três partes. Na primeira, escreva uma coisa que as pessoas sempre pedem pra você resolver. Vale organizar uma mudança, explicar uma planilha ou acalmar um cliente.",
+      "start": 48.996604166666664,
+      "end": 59.81814583333333,
+      "cues": [
+        {
+          "text": "Pegue uma folha e divida em três partes.",
+          "start": 48.996604166666664,
+          "end": 51.396125
+        },
+        {
+          "text": "Na primeira, escreva uma coisa que as pessoas sempre pedem pra você resolver.",
+          "start": 51.596125,
+          "end": 55.529604166666665
+        },
+        {
+          "text": "Vale organizar uma mudança, explicar uma planilha ou acalmar um cliente.",
+          "start": 55.72960416666667,
+          "end": 59.61814583333334
+        }
+      ]
+    },
+    {
+      "sec": 1,
+      "para": 1,
+      "title": "Antes de escolher",
+      "text": "Na segunda, anote quem poderia apresentar você a alguém com esse problema. Na terceira, escreva uma prova do seu trabalho que possa mostrar com autorização. Uma foto, uma recomendação, uma demonstração feita por você.",
+      "start": 59.948145833333335,
+      "end": 72.286375,
+      "cues": [
+        {
+          "text": "Na segunda, anote quem poderia apresentar você a alguém com esse problema.",
+          "start": 59.948145833333335,
+          "end": 63.58347916666666
+        },
+        {
+          "text": "Na terceira, escreva uma prova do seu trabalho",
+          "start": 63.783479166666666,
+          "end": 66.37102083333333
+        },
+        {
+          "text": "que possa mostrar com autorização.",
+          "start": 66.49102083333334,
+          "end": 68.2865
+        },
+        {
+          "text": "Uma foto, uma recomendação, uma demonstração feita por você.",
+          "start": 68.4865,
+          "end": 72.086375
+        }
+      ]
+    },
+    {
+      "sec": 1,
+      "para": 2,
+      "title": "Antes de escolher",
+      "text": "Aí estão experiência, contatos e reputação. Agora marque três limites. Quanto tempo você tem por semana? Quanto consegue gastar num teste sem comprometer as contas de casa? E que esforço físico cabe na sua rotina?",
+      "start": 72.416375,
+      "end": 85.1099375,
+      "cues": [
+        {
+          "text": "Aí estão experiência, contatos e reputação.",
+          "start": 72.416375,
+          "end": 75.12758333333333
+        },
+        {
+          "text": "Agora marque três limites.",
+          "start": 75.32758333333334,
+          "end": 76.9636875
+        },
+        {
+          "text": "Quanto tempo você tem por semana?",
+          "start": 77.1636875,
+          "end": 78.8256875
+        },
+        {
+          "text": "Quanto consegue gastar num teste sem comprometer as contas de casa?",
+          "start": 79.0256875,
+          "end": 82.28960416666666
+        },
+        {
+          "text": "E que esforço físico cabe na sua rotina?",
+          "start": 82.48960416666667,
+          "end": 84.9099375
+        }
+      ]
+    },
+    {
+      "sec": 1,
+      "para": 3,
+      "title": "Antes de escolher",
+      "text": "Os valores que vamos usar são contas inventadas pra comparar propostas. Considere que você já tem os equipamentos básicos. O que entra é faturamento. Ainda tem despesas, impostos e o valor da sua hora.",
+      "start": 85.2399375,
+      "end": 96.7528125,
+      "cues": [
+        {
+          "text": "Os valores que vamos usar são contas inventadas pra comparar propostas.",
+          "start": 85.2399375,
+          "end": 88.9731875
+        },
+        {
+          "text": "Considere que você já tem os equipamentos básicos.",
+          "start": 89.1731875,
+          "end": 91.879
+        },
+        {
+          "text": "O que entra é faturamento.",
+          "start": 92.079,
+          "end": 93.3475
+        },
+        {
+          "text": "Ainda tem despesas, impostos e o valor da sua hora.",
+          "start": 93.5475,
+          "end": 96.5528125
+        }
+      ]
+    },
+    {
+      "sec": 2,
+      "para": 0,
+      "title": "8 • Consultoria de processos",
+      "text": "Oito. Consultoria para pequenos negócios. Se você já fechou uma loja no fim do dia, sabe que cinco minutos procurando uma comanda parecem uma eternidade quando tem gente na fila.",
+      "start": 97.0528125,
+      "end": 107.78460416666667,
+      "cues": [
+        {
+          "text": "Oito.",
+          "start": 97.0528125,
+          "end": 97.63689583333333
+        },
+        {
+          "text": "Consultoria para pequenos negócios.",
+          "start": 97.83689583333333,
+          "end": 99.83604166666667
+        },
+        {
+          "text": "Se você já fechou uma loja no fim do dia, sabe",
+          "start": 100.03604166666666,
+          "end": 102.66585416666666
+        },
+        {
+          "text": "que cinco minutos procurando uma comanda parecem uma eternidade",
+          "start": 102.78585416666667,
+          "end": 106.01764583333333
+        },
+        {
+          "text": "quando tem gente na fila.",
+          "start": 106.13764583333334,
+          "end": 107.58460416666667
+        }
+      ]
+    },
+    {
+      "sec": 2,
+      "para": 1,
+      "title": "8 • Consultoria de processos",
+      "text": "Visite um comércio conhecido e pergunte qual tarefa mais atrasa o fechamento. Ofereça acompanhar uma tarde e entregar uma rotina de conferência em uma página. Combine uma segunda visita para ver o que funcionou.",
+      "start": 107.91460416666666,
+      "end": 119.48725,
+      "cues": [
+        {
+          "text": "Visite um comércio conhecido e pergunte qual tarefa mais atrasa o fechamento.",
+          "start": 107.91460416666666,
+          "end": 112.24541666666667
+        },
+        {
+          "text": "Ofereça acompanhar uma tarde e entregar uma rotina de conferência em uma página.",
+          "start": 112.44541666666667,
+          "end": 116.5726875
+        },
+        {
+          "text": "Combine uma segunda visita para ver o que funcionou.",
+          "start": 116.7726875,
+          "end": 119.28725
+        }
+      ]
+    },
+    {
+      "sec": 2,
+      "para": 2,
+      "title": "8 • Consultoria de processos",
+      "text": "Imagine cinquenta reais em transporte e impressões, e duas visitas de duzentos e cinquenta reais. Entram quinhentos. Agora conte também o tempo que você passou em casa escrevendo o material.",
+      "start": 119.61725,
+      "end": 130.45241666666666,
+      "cues": [
+        {
+          "text": "Imagine cinquenta reais em transporte e impressões, e duas visitas de duzentos",
+          "start": 119.61725,
+          "end": 124.04297916666667
+        },
+        {
+          "text": "e cinquenta reais.",
+          "start": 124.16297916666667,
+          "end": 125.43202083333334
+        },
+        {
+          "text": "Entram quinhentos.",
+          "start": 125.63202083333333,
+          "end": 126.627
+        },
+        {
+          "text": "Agora conte também o tempo que você passou em casa escrevendo o material.",
+          "start": 126.827,
+          "end": 130.25241666666668
+        }
+      ]
+    },
+    {
+      "sec": 2,
+      "para": 3,
+      "title": "8 • Consultoria de processos",
+      "text": "O cuidado aqui é definir onde termina a entrega. Se o dono pedir que você treine a equipe inteira, faça outra proposta. A experiência ajuda justamente a prever esse trabalho escondido.",
+      "start": 130.58241666666666,
+      "end": 140.57660416666667,
+      "cues": [
+        {
+          "text": "O cuidado aqui é definir onde termina a entrega.",
+          "start": 130.58241666666666,
+          "end": 132.965375
+        },
+        {
+          "text": "Se o dono pedir que você treine a equipe inteira, faça outra proposta.",
+          "start": 133.165375,
+          "end": 136.85835416666666
+        },
+        {
+          "text": "A experiência ajuda justamente a prever esse trabalho escondido.",
+          "start": 137.05835416666667,
+          "end": 140.37660416666668
+        }
+      ]
+    },
+    {
+      "sec": 3,
+      "para": 0,
+      "title": "7 • Apoio a anfitriões",
+      "text": "Sete. Apoio local para quem recebe hóspedes. Uma família chega cansada, a chave emperra e o dono está em outra cidade. Quem atende o telefone?",
+      "start": 140.87660416666668,
+      "end": 150.21020833333333,
+      "cues": [
+        {
+          "text": "Sete.",
+          "start": 140.87660416666668,
+          "end": 141.52383333333333
+        },
+        {
+          "text": "Apoio local para quem recebe hóspedes.",
+          "start": 141.72383333333335,
+          "end": 143.91785416666667
+        },
+        {
+          "text": "Uma família chega cansada, a chave emperra e o dono está em outra cidade.",
+          "start": 144.11785416666666,
+          "end": 148.44902083333332
+        },
+        {
+          "text": "Quem atende o telefone?",
+          "start": 148.64902083333334,
+          "end": 150.01020833333334
+        }
+      ]
+    },
+    {
+      "sec": 3,
+      "para": 1,
+      "title": "7 • Apoio a anfitriões",
+      "text": "Se você conhece o bairro e sabe lidar com imprevistos, ofereça a um anfitrião a conferência do imóvel e a recepção dos visitantes já confirmados. Faça uma demonstração com o proprietário presente.",
+      "start": 150.34020833333332,
+      "end": 161.53952083333334,
+      "cues": [
+        {
+          "text": "Se você conhece o bairro e sabe lidar com imprevistos,",
+          "start": 150.34020833333332,
+          "end": 153.66170833333334
+        },
+        {
+          "text": "ofereça a um anfitrião a conferência do imóvel",
+          "start": 153.78170833333334,
+          "end": 156.17097916666665
+        },
+        {
+          "text": "e a recepção dos visitantes já confirmados.",
+          "start": 156.29097916666666,
+          "end": 158.76722916666668
+        },
+        {
+          "text": "Faça uma demonstração com o proprietário presente.",
+          "start": 158.96722916666667,
+          "end": 161.33952083333332
+        }
+      ]
+    },
+    {
+      "sec": 3,
+      "para": 2,
+      "title": "7 • Apoio a anfitriões",
+      "text": "Reserve, por exemplo, oitenta reais para deslocamentos iniciais. Quatro recepções a noventa reais somam trezentos e sessenta. Só que uma chegada à meia-noite pode custar bem mais do que você calculou.",
+      "start": 161.66952083333334,
+      "end": 173.01920833333332,
+      "cues": [
+        {
+          "text": "Reserve, por exemplo, oitenta reais para deslocamentos iniciais.",
+          "start": 161.66952083333334,
+          "end": 165.38222916666666
+        },
+        {
+          "text": "Quatro recepções a noventa reais somam trezentos e sessenta.",
+          "start": 165.58222916666668,
+          "end": 168.79189583333334
+        },
+        {
+          "text": "Só que uma chegada à meia-noite pode custar bem mais do que você calculou.",
+          "start": 168.99189583333333,
+          "end": 172.81920833333334
+        }
+      ]
+    },
+    {
+      "sec": 3,
+      "para": 3,
+      "title": "7 • Apoio a anfitriões",
+      "text": "Acerte horários, guarda das chaves e quem autoriza despesas. Limite o serviço ao apoio combinado. Se a sua noite já está comprometida, a próxima ideia pode se encaixar melhor.",
+      "start": 173.14920833333332,
+      "end": 183.45522916666667,
+      "cues": [
+        {
+          "text": "Acerte horários, guarda das chaves e quem autoriza despesas.",
+          "start": 173.14920833333332,
+          "end": 176.754125
+        },
+        {
+          "text": "Limite o serviço ao apoio combinado.",
+          "start": 176.954125,
+          "end": 178.96891666666667
+        },
+        {
+          "text": "Se a sua noite já está comprometida, a próxima ideia pode se encaixar melhor.",
+          "start": 179.16891666666666,
+          "end": 183.25522916666668
+        }
+      ]
+    },
+    {
+      "sec": 4,
+      "para": 0,
+      "title": "6 • Representação comercial",
+      "text": "Seis. Representação comercial. Pense numa costureira que passou anos comprando tecido. Ela sabe qual material encolhe, qual fornecedor cumpre prazo e o que uma oficina pequena não pode comprar em excesso.",
+      "start": 183.75522916666668,
+      "end": 195.90347916666667,
+      "cues": [
+        {
+          "text": "Seis.",
+          "start": 183.75522916666668,
+          "end": 184.38227083333334
+        },
+        {
+          "text": "Representação comercial.",
+          "start": 184.58227083333333,
+          "end": 185.9575625
+        },
+        {
+          "text": "Pense numa costureira que passou anos comprando tecido.",
+          "start": 186.1575625,
+          "end": 189.0564375
+        },
+        {
+          "text": "Ela sabe qual material encolhe, qual fornecedor cumpre prazo e o",
+          "start": 189.2564375,
+          "end": 192.96891666666667
+        },
+        {
+          "text": "que uma oficina pequena não pode comprar em excesso.",
+          "start": 193.08891666666668,
+          "end": 195.70347916666665
+        }
+      ]
+    },
+    {
+      "sec": 4,
+      "para": 1,
+      "title": "6 • Representação comercial",
+      "text": "Essa experiência vale numa conversa com um fabricante. Antes de assumir uma região, confirme os requisitos de registro com o conselho regional e peça as condições por escrito.",
+      "start": 196.03347916666667,
+      "end": 205.78908333333334,
+      "cues": [
+        {
+          "text": "Essa experiência vale numa conversa com um fabricante.",
+          "start": 196.03347916666667,
+          "end": 198.80333333333334
+        },
+        {
+          "text": "Antes de assumir uma região, confirme os requisitos de registro com o",
+          "start": 199.00333333333333,
+          "end": 202.68289583333333
+        },
+        {
+          "text": "conselho regional e peça as condições por escrito.",
+          "start": 202.80289583333334,
+          "end": 205.58908333333332
+        }
+      ]
+    },
+    {
+      "sec": 4,
+      "para": 2,
+      "title": "6 • Representação comercial",
+      "text": "Imagine uma comissão de cinco por cento sobre seis mil reais em vendas elegíveis. São trezentos reais. Se as primeiras visitas custarem cento e vinte, já dá pra sentir quanto a distância pesa. Registro e outras despesas ficam fora dessa conta.",
+      "start": 205.91908333333333,
+      "end": 220.910625,
+      "cues": [
+        {
+          "text": "Imagine uma comissão de cinco por cento sobre seis mil reais em vendas",
+          "start": 205.91908333333333,
+          "end": 209.62604166666668
+        },
+        {
+          "text": "elegíveis.",
+          "start": 209.74604166666666,
+          "end": 210.61108333333334
+        },
+        {
+          "text": "São trezentos reais.",
+          "start": 210.81108333333333,
+          "end": 212.22560416666667
+        },
+        {
+          "text": "Se as primeiras visitas custarem cento e vinte,",
+          "start": 212.42560416666666,
+          "end": 215.18770833333335
+        },
+        {
+          "text": "já dá pra sentir quanto a distância pesa.",
+          "start": 215.30770833333332,
+          "end": 217.53247916666666
+        },
+        {
+          "text": "Registro e outras despesas ficam fora dessa conta.",
+          "start": 217.73247916666668,
+          "end": 220.710625
+        }
+      ]
+    },
+    {
+      "sec": 4,
+      "para": 3,
+      "title": "6 • Representação comercial",
+      "text": "Pergunte quando a comissão é paga e o que acontece se o pedido voltar. Faça essa conversa antes de colocar o carro na estrada.",
+      "start": 221.040625,
+      "end": 227.7665,
+      "cues": [
+        {
+          "text": "Pergunte quando a comissão é paga e o que acontece se o pedido voltar.",
+          "start": 221.040625,
+          "end": 224.49860416666667
+        },
+        {
+          "text": "Faça essa conversa antes de colocar o carro na estrada.",
+          "start": 224.69860416666666,
+          "end": 227.5665
+        }
+      ]
+    },
+    {
+      "sec": 5,
+      "para": 0,
+      "title": "5 • Organização residencial",
+      "text": "Cinco. Organização residencial. Sabe o que pode acabar com uma organização linda em três dias? Guardar a toalha de uso diário numa prateleira que ninguém alcança.",
+      "start": 228.0665,
+      "end": 237.15560416666668,
+      "cues": [
+        {
+          "text": "Cinco.",
+          "start": 228.0665,
+          "end": 228.708
+        },
+        {
+          "text": "Organização residencial.",
+          "start": 228.908,
+          "end": 230.52029166666668
+        },
+        {
+          "text": "Sabe o que pode acabar com uma organização linda em três dias?",
+          "start": 230.72029166666667,
+          "end": 233.73264583333332
+        },
+        {
+          "text": "Guardar a toalha de uso diário numa prateleira que ninguém alcança.",
+          "start": 233.93264583333334,
+          "end": 236.95560416666666
+        }
+      ]
+    },
+    {
+      "sec": 5,
+      "para": 1,
+      "title": "5 • Organização residencial",
+      "text": "Quem já cuidou de uma casa cheia sabe perguntar quem usa cada coisa e com que frequência. Comece por um único armário. Convide uma pessoa conhecida a escolher a parte da casa que mais atrasa a manhã dela.",
+      "start": 237.28560416666667,
+      "end": 249.293875,
+      "cues": [
+        {
+          "text": "Quem já cuidou de uma casa cheia sabe perguntar quem usa cada coisa e com",
+          "start": 237.28560416666667,
+          "end": 241.75835416666666
+        },
+        {
+          "text": "que frequência.",
+          "start": 241.87835416666667,
+          "end": 242.90575
+        },
+        {
+          "text": "Comece por um único armário.",
+          "start": 243.10575,
+          "end": 244.4658125
+        },
+        {
+          "text": "Convide uma pessoa conhecida a escolher a parte da casa",
+          "start": 244.6658125,
+          "end": 247.48533333333333
+        },
+        {
+          "text": "que mais atrasa a manhã dela.",
+          "start": 247.60533333333333,
+          "end": 249.093875
+        }
+      ]
+    },
+    {
+      "sec": 5,
+      "para": 2,
+      "title": "5 • Organização residencial",
+      "text": "Numa simulação, você gasta quarenta reais com etiquetas e transporte e cobra duzentos e quarenta pelo ambiente. Use as caixas que já existem. Depois de uma semana, pergunte o que voltou a ficar fora do lugar.",
+      "start": 249.423875,
+      "end": 261.08827083333335,
+      "cues": [
+        {
+          "text": "Numa simulação, você gasta quarenta reais com etiquetas e transporte",
+          "start": 249.423875,
+          "end": 253.34383333333332
+        },
+        {
+          "text": "e cobra duzentos e quarenta pelo ambiente.",
+          "start": 253.46383333333333,
+          "end": 255.562125
+        },
+        {
+          "text": "Use as caixas que já existem.",
+          "start": 255.762125,
+          "end": 257.48477083333336
+        },
+        {
+          "text": "Depois de uma semana, pergunte o que voltou a ficar fora do lugar.",
+          "start": 257.68477083333335,
+          "end": 260.8882708333333
+        }
+      ]
+    },
+    {
+      "sec": 5,
+      "para": 3,
+      "title": "5 • Organização residencial",
+      "text": "Nunca descarte um objeto sem permissão. E combine separadamente se pode fotografar e divulgar o resultado. Uma casa organizada continua sendo um espaço privado.",
+      "start": 261.21827083333335,
+      "end": 270.81145833333335,
+      "cues": [
+        {
+          "text": "Nunca descarte um objeto sem permissão.",
+          "start": 261.21827083333335,
+          "end": 263.39070833333335
+        },
+        {
+          "text": "E combine separadamente se pode fotografar e divulgar o resultado.",
+          "start": 263.59070833333334,
+          "end": 267.368
+        },
+        {
+          "text": "Uma casa organizada continua sendo um espaço privado.",
+          "start": 267.568,
+          "end": 270.61145833333336
+        }
+      ]
+    },
+    {
+      "sec": 6,
+      "para": 0,
+      "title": "4 • Comida por encomenda",
+      "text": "Quatro. Comida por encomenda. Se a família sempre pede a sua empada nas festas, a primeira pergunta é outra. Você consegue fazer vinte iguais e entregar todas na mesma hora?",
+      "start": 271.11145833333336,
+      "end": 281.4265,
+      "cues": [
+        {
+          "text": "Quatro.",
+          "start": 271.11145833333336,
+          "end": 271.73164583333335
+        },
+        {
+          "text": "Comida por encomenda.",
+          "start": 271.93164583333333,
+          "end": 273.10516666666666
+        },
+        {
+          "text": "Se a família sempre pede a sua empada nas festas, a primeira pergunta é outra.",
+          "start": 273.30516666666665,
+          "end": 277.6430833333333
+        },
+        {
+          "text": "Você consegue fazer vinte iguais e entregar todas na mesma hora?",
+          "start": 277.8430833333333,
+          "end": 281.2265
+        }
+      ]
+    },
+    {
+      "sec": 6,
+      "para": 1,
+      "title": "4 • Comida por encomenda",
+      "text": "Confira as exigências sanitárias locais antes de vender. Escolha um sabor, informe ingredientes e alergênicos e ofereça uma data de retirada a um escritório próximo. Confirme a quantidade antes de comprar.",
+      "start": 281.5565,
+      "end": 292.88797916666664,
+      "cues": [
+        {
+          "text": "Confira as exigências sanitárias locais antes de vender.",
+          "start": 281.5565,
+          "end": 284.4648125
+        },
+        {
+          "text": "Escolha um sabor, informe ingredientes e alergênicos",
+          "start": 284.6648125,
+          "end": 287.61258333333336
+        },
+        {
+          "text": "e ofereça uma data de retirada a um escritório próximo.",
+          "start": 287.7325833333333,
+          "end": 290.61975
+        },
+        {
+          "text": "Confirme a quantidade antes de comprar.",
+          "start": 290.81975,
+          "end": 292.68797916666665
+        }
+      ]
+    },
+    {
+      "sec": 6,
+      "para": 2,
+      "title": "4 • Comida por encomenda",
+      "text": "Imagine vinte unidades a doze reais. Entram duzentos e quarenta. Se ingredientes e embalagens custarem cento e dez, sobram cento e trinta antes do gás, energia, trabalho, tributos e entrega.",
+      "start": 293.0179791666667,
+      "end": 305.091625,
+      "cues": [
+        {
+          "text": "Imagine vinte unidades a doze reais.",
+          "start": 293.0179791666667,
+          "end": 295.272
+        },
+        {
+          "text": "Entram duzentos e quarenta.",
+          "start": 295.472,
+          "end": 296.9598541666667
+        },
+        {
+          "text": "Se ingredientes e embalagens custarem cento e dez, sobram cento",
+          "start": 297.15985416666666,
+          "end": 301.10439583333334
+        },
+        {
+          "text": "e trinta antes do gás, energia, trabalho, tributos e entrega.",
+          "start": 301.22439583333335,
+          "end": 304.891625
+        }
+      ]
+    },
+    {
+      "sec": 6,
+      "para": 3,
+      "title": "4 • Comida por encomenda",
+      "text": "Agora faça a conta com quinze unidades vendidas e vinte produzidas. Entram cento e oitenta. Com o mesmo gasto inicial, restam setenta. Cinco empadas sem comprador mudaram o dia inteiro.",
+      "start": 305.221625,
+      "end": 316.00072916666664,
+      "cues": [
+        {
+          "text": "Agora faça a conta com quinze unidades vendidas e vinte produzidas.",
+          "start": 305.221625,
+          "end": 309.05679166666664
+        },
+        {
+          "text": "Entram cento e oitenta.",
+          "start": 309.2567916666667,
+          "end": 310.5155833333333
+        },
+        {
+          "text": "Com o mesmo gasto inicial, restam setenta.",
+          "start": 310.7155833333333,
+          "end": 313.098125
+        },
+        {
+          "text": "Cinco empadas sem comprador mudaram o dia inteiro.",
+          "start": 313.298125,
+          "end": 315.80072916666666
+        }
+      ]
+    },
+    {
+      "sec": 7,
+      "para": 0,
+      "title": "3 • Oficinas práticas",
+      "text": "Três. Oficinas práticas. Quem ensina há muito tempo costuma saber exatamente em qual passo o iniciante vai travar. Use essa vantagem.",
+      "start": 316.30072916666666,
+      "end": 324.95408333333336,
+      "cues": [
+        {
+          "text": "Três.",
+          "start": 316.30072916666666,
+          "end": 316.9195625
+        },
+        {
+          "text": "Oficinas práticas.",
+          "start": 317.1195625,
+          "end": 318.46891666666664
+        },
+        {
+          "text": "Quem ensina há muito tempo costuma saber exatamente em qual passo o iniciante",
+          "start": 318.6689166666667,
+          "end": 322.44675
+        },
+        {
+          "text": "vai travar.",
+          "start": 322.56675,
+          "end": 323.3144791666667
+        },
+        {
+          "text": "Use essa vantagem.",
+          "start": 323.51447916666666,
+          "end": 324.7540833333333
+        }
+      ]
+    },
+    {
+      "sec": 7,
+      "para": 1,
+      "title": "3 • Oficinas práticas",
+      "text": "Em vez de preparar trinta aulas, convide seis pessoas para montar uma planilha de orçamento em uma hora. Peça a um grupo de comerciantes que indique quem ainda faz a conta no papel.",
+      "start": 325.08408333333335,
+      "end": 334.54147916666665,
+      "cues": [
+        {
+          "text": "Em vez de preparar trinta aulas, convide seis pessoas",
+          "start": 325.08408333333335,
+          "end": 328.2117083333333
+        },
+        {
+          "text": "para montar uma planilha de orçamento em uma hora.",
+          "start": 328.3317083333333,
+          "end": 330.53816666666665
+        },
+        {
+          "text": "Peça a um grupo de comerciantes que indique quem ainda faz a conta no papel.",
+          "start": 330.73816666666664,
+          "end": 334.34147916666666
+        }
+      ]
+    },
+    {
+      "sec": 7,
+      "para": 2,
+      "title": "3 • Oficinas práticas",
+      "text": "Com computador e internet disponíveis, suponha trinta reais de material e seis vagas a quarenta e cinco reais. A turma completa fatura duzentos e setenta. Com duas inscrições, entram noventa.",
+      "start": 334.67147916666664,
+      "end": 346.18472916666667,
+      "cues": [
+        {
+          "text": "Com computador e internet disponíveis, suponha trinta reais de material",
+          "start": 334.67147916666664,
+          "end": 338.4858125
+        },
+        {
+          "text": "e seis vagas a quarenta e cinco reais.",
+          "start": 338.6058125,
+          "end": 341.04097916666666
+        },
+        {
+          "text": "A turma completa fatura duzentos e setenta.",
+          "start": 341.24097916666665,
+          "end": 343.8366458333333
+        },
+        {
+          "text": "Com duas inscrições, entram noventa.",
+          "start": 344.03664583333335,
+          "end": 345.9847291666667
+        }
+      ]
+    },
+    {
+      "sec": 7,
+      "para": 3,
+      "title": "3 • Oficinas práticas",
+      "text": "Defina o mínimo para abrir a turma e explique o que acontece se ela não fechar. No fim, peça que cada pessoa refaça sozinha uma tarefa. A dificuldade que aparecer ali pode virar a próxima aula.",
+      "start": 346.31472916666667,
+      "end": 356.61339583333336,
+      "cues": [
+        {
+          "text": "Defina o mínimo para abrir a turma e explique o que acontece se ela não fechar.",
+          "start": 346.31472916666667,
+          "end": 349.87660416666665
+        },
+        {
+          "text": "No fim, peça que cada pessoa refaça sozinha uma tarefa.",
+          "start": 350.07660416666664,
+          "end": 353.249125
+        },
+        {
+          "text": "A dificuldade que aparecer ali pode virar a próxima aula.",
+          "start": 353.449125,
+          "end": 356.4133958333333
+        }
+      ]
+    },
+    {
+      "sec": 8,
+      "para": 0,
+      "title": "2 • Catálogo digital",
+      "text": "Dois. Catálogo digital para lojas do bairro. Olhe para essa caneca. A foto está bonita. Mas ela cabe embaixo da cafeteira? Pode ir ao micro-ondas? Tem outra cor?",
+      "start": 356.9133958333333,
+      "end": 367.38129166666664,
+      "cues": [
+        {
+          "text": "Dois.",
+          "start": 356.9133958333333,
+          "end": 357.5685625
+        },
+        {
+          "text": "Catálogo digital para lojas do bairro.",
+          "start": 357.7685625,
+          "end": 359.84127083333334
+        },
+        {
+          "text": "Olhe para essa caneca.",
+          "start": 360.04127083333333,
+          "end": 361.2721666666667
+        },
+        {
+          "text": "A foto está bonita.",
+          "start": 361.4721666666667,
+          "end": 362.749375
+        },
+        {
+          "text": "Mas ela cabe embaixo da cafeteira?",
+          "start": 362.949375,
+          "end": 364.7224375
+        },
+        {
+          "text": "Pode ir ao micro-ondas?",
+          "start": 364.9224375,
+          "end": 366.0601875
+        },
+        {
+          "text": "Tem outra cor?",
+          "start": 366.2601875,
+          "end": 367.18129166666665
+        }
+      ]
+    },
+    {
+      "sec": 8,
+      "para": 1,
+      "title": "2 • Catálogo digital",
+      "text": "Quem já vendeu no balcão reconhece as perguntas que se repetem. Peça autorização a uma loja para fotografar uma peça perto da janela. Monte uma ficha com medidas, preço confirmado e as dúvidas respondidas pelo dono.",
+      "start": 367.5112916666667,
+      "end": 379.7450625,
+      "cues": [
+        {
+          "text": "Quem já vendeu no balcão reconhece as perguntas que se repetem.",
+          "start": 367.5112916666667,
+          "end": 370.8515208333333
+        },
+        {
+          "text": "Peça autorização a uma loja para fotografar uma peça perto da janela.",
+          "start": 371.0515208333333,
+          "end": 374.70804166666665
+        },
+        {
+          "text": "Monte uma ficha com medidas, preço confirmado",
+          "start": 374.9080416666667,
+          "end": 377.4368958333333
+        },
+        {
+          "text": "e as dúvidas respondidas pelo dono.",
+          "start": 377.55689583333333,
+          "end": 379.5450625
+        }
+      ]
+    },
+    {
+      "sec": 8,
+      "para": 2,
+      "title": "2 • Catálogo digital",
+      "text": "Mostre a diferença no próprio celular. Num pacote de dez produtos por trezentos reais, você poderia separar sessenta para fundo e transporte. Combine quantas revisões estão incluídas e quem vai atualizar os preços.",
+      "start": 379.8750625,
+      "end": 392.0073125,
+      "cues": [
+        {
+          "text": "Mostre a diferença no próprio celular.",
+          "start": 379.8750625,
+          "end": 381.8797916666667
+        },
+        {
+          "text": "Num pacote de dez produtos por trezentos reais,",
+          "start": 382.07979166666667,
+          "end": 384.8148125
+        },
+        {
+          "text": "você poderia separar sessenta para fundo e transporte.",
+          "start": 384.9348125,
+          "end": 387.7267083333333
+        },
+        {
+          "text": "Combine quantas revisões estão incluídas e quem vai atualizar os preços.",
+          "start": 387.92670833333335,
+          "end": 391.8073125
+        }
+      ]
+    },
+    {
+      "sec": 8,
+      "para": 3,
+      "title": "2 • Catálogo digital",
+      "text": "Agora repare. A ficha ajuda porque antecipa uma pergunta. Na padaria do Ricardo, faltava justamente uma pergunta que ninguém fazia.",
+      "start": 392.1373125,
+      "end": 399.80622916666664,
+      "cues": [
+        {
+          "text": "Agora repare.",
+          "start": 392.1373125,
+          "end": 393.023125
+        },
+        {
+          "text": "A ficha ajuda porque antecipa uma pergunta.",
+          "start": 393.223125,
+          "end": 395.5268125
+        },
+        {
+          "text": "Na padaria do Ricardo, faltava justamente uma pergunta que ninguém fazia.",
+          "start": 395.7268125,
+          "end": 399.60622916666665
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 0,
+      "title": "1 • Atendimento com IA",
+      "text": "Um. Serviço de atendimento com inteligência artificial. Na primeira linha da proposta, Ricardo tinha escrito, automatizar todas as mensagens da padaria. Ele riscou a frase depois de passar uma manhã ao lado da dona.",
+      "start": 400.10622916666665,
+      "end": 412.7051875,
+      "cues": [
+        {
+          "text": "Um.",
+          "start": 400.10622916666665,
+          "end": 400.64197916666666
+        },
+        {
+          "text": "Serviço de atendimento com inteligência artificial.",
+          "start": 400.84197916666665,
+          "end": 403.41935416666666
+        },
+        {
+          "text": "Na primeira linha da proposta, Ricardo tinha escrito,",
+          "start": 403.61935416666665,
+          "end": 406.581125
+        },
+        {
+          "text": "automatizar todas as mensagens da padaria.",
+          "start": 406.701125,
+          "end": 409.17783333333335
+        },
+        {
+          "text": "Ele riscou a frase depois de passar uma manhã ao lado da dona.",
+          "start": 409.37783333333334,
+          "end": 412.5051875
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 1,
+      "title": "1 • Atendimento com IA",
+      "text": "Um coração vermelho queria dizer, vi a sua mensagem. A cliente tinha entendido, seu bolo está confirmado. Se um robô respondesse mais depressa do mesmo jeito, o problema continuaria.",
+      "start": 412.8351875,
+      "end": 422.6138125,
+      "cues": [
+        {
+          "text": "Um coração vermelho queria dizer, vi a sua mensagem.",
+          "start": 412.8351875,
+          "end": 415.55460416666665
+        },
+        {
+          "text": "A cliente tinha entendido, seu bolo está confirmado.",
+          "start": 415.75460416666664,
+          "end": 418.3111666666667
+        },
+        {
+          "text": "Se um robô respondesse mais depressa do mesmo jeito, o problema continuaria.",
+          "start": 418.51116666666667,
+          "end": 422.4138125
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 2,
+      "title": "1 • Atendimento com IA",
+      "text": "Ricardo abriu o caderno e desenhou duas colunas. Pedido recebido. Pedido confirmado pela cozinha. Entre as duas, uma pessoa precisava conferir sabor, tamanho, data, horário e capacidade de produção.",
+      "start": 422.7438125,
+      "end": 435.13579166666665,
+      "cues": [
+        {
+          "text": "Ricardo abriu o caderno e desenhou duas colunas.",
+          "start": 422.7438125,
+          "end": 425.36041666666665
+        },
+        {
+          "text": "Pedido recebido.",
+          "start": 425.56041666666664,
+          "end": 426.6530833333333
+        },
+        {
+          "text": "Pedido confirmado pela cozinha.",
+          "start": 426.85308333333336,
+          "end": 428.519125
+        },
+        {
+          "text": "Entre as duas, uma pessoa precisava conferir sabor, tamanho, data, horário",
+          "start": 428.719125,
+          "end": 433.2205416666667
+        },
+        {
+          "text": "e capacidade de produção.",
+          "start": 433.34054166666664,
+          "end": 434.93579166666666
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 3,
+      "title": "1 • Atendimento com IA",
+      "text": "Ele montou uma demonstração com mensagens inventadas. A inteligência artificial preparava um resumo e apontava o que faltava. Só a equipe podia aceitar a encomenda. Quando alguém escreveu sábado, o sistema pediu a data completa.",
+      "start": 435.26579166666664,
+      "end": 447.81022916666666,
+      "cues": [
+        {
+          "text": "Ele montou uma demonstração com mensagens inventadas.",
+          "start": 435.26579166666664,
+          "end": 437.99414583333333
+        },
+        {
+          "text": "A inteligência artificial preparava um resumo e apontava o que faltava.",
+          "start": 438.1941458333333,
+          "end": 441.89641666666665
+        },
+        {
+          "text": "Só a equipe podia aceitar a encomenda.",
+          "start": 442.09641666666664,
+          "end": 444.0662291666667
+        },
+        {
+          "text": "Quando alguém escreveu sábado, o sistema pediu a data completa.",
+          "start": 444.2662291666667,
+          "end": 447.61022916666667
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 4,
+      "title": "1 • Atendimento com IA",
+      "text": "Pra testar essa ideia, mostre a um comerciante três conversas fictícias. Uma completa, uma sem horário e outra com uma alteração de última hora. Veja se a equipe percebe a mudança antes de responder.",
+      "start": 447.94022916666665,
+      "end": 459.59975,
+      "cues": [
+        {
+          "text": "Pra testar essa ideia, mostre a um comerciante três conversas fictícias.",
+          "start": 447.94022916666665,
+          "end": 452.1140625
+        },
+        {
+          "text": "Uma completa, uma sem horário e outra com uma alteração de última hora.",
+          "start": 452.3140625,
+          "end": 456.1045
+        },
+        {
+          "text": "Veja se a equipe percebe a mudança antes de responder.",
+          "start": 456.3045,
+          "end": 459.39975
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 5,
+      "title": "1 • Atendimento com IA",
+      "text": "Imagine cem reais de ferramentas no primeiro mês e uma implantação de quatrocentos reais. Desconte também configuração, treinamento e suporte. Combine quem paga a mensalidade seguinte. Preserve os dados dos clientes e deixe uma saída para atendimento humano.",
+      "start": 459.72975,
+      "end": 474.27427083333333,
+      "cues": [
+        {
+          "text": "Imagine cem reais de ferramentas no primeiro mês",
+          "start": 459.72975,
+          "end": 462.33089583333333
+        },
+        {
+          "text": "e uma implantação de quatrocentos reais.",
+          "start": 462.45089583333333,
+          "end": 464.6660625
+        },
+        {
+          "text": "Desconte também configuração, treinamento e suporte.",
+          "start": 464.8660625,
+          "end": 467.76635416666664
+        },
+        {
+          "text": "Combine quem paga a mensalidade seguinte.",
+          "start": 467.9663541666667,
+          "end": 470.24522916666666
+        },
+        {
+          "text": "Preserve os dados dos clientes e deixe uma saída para atendimento humano.",
+          "start": 470.44522916666665,
+          "end": 474.07427083333334
+        }
+      ]
+    },
+    {
+      "sec": 9,
+      "para": 6,
+      "title": "1 • Atendimento com IA",
+      "text": "O primeiro serviço que a dona aceitou testar foi a ficha de confirmação. A automação podia esperar. Ricardo encontrou uma oportunidade porque sabia onde um pedido costumava se perder.",
+      "start": 474.4042708333333,
+      "end": 484.68870833333335,
+      "cues": [
+        {
+          "text": "O primeiro serviço que a dona aceitou testar foi a ficha de confirmação.",
+          "start": 474.4042708333333,
+          "end": 478.08841666666666
+        },
+        {
+          "text": "A automação podia esperar.",
+          "start": 478.28841666666665,
+          "end": 479.800625
+        },
+        {
+          "text": "Ricardo encontrou uma oportunidade porque sabia onde um pedido costumava",
+          "start": 480.000625,
+          "end": 483.5564166666667
+        },
+        {
+          "text": "se perder.",
+          "start": 483.6764166666667,
+          "end": 484.4887083333333
+        }
+      ]
+    },
+    {
+      "sec": 10,
+      "para": 0,
+      "title": "Um mês para testar",
+      "text": "Se duas dessas ideias chamaram sua atenção, escolha aquela em que você consegue falar com um possível cliente amanhã. Vamos transformar isso num plano de trinta dias.",
+      "start": 484.9887083333333,
+      "end": 493.56829166666665,
+      "cues": [
+        {
+          "text": "Se duas dessas ideias chamaram sua atenção, escolha aquela em",
+          "start": 484.9887083333333,
+          "end": 488.1600208333333
+        },
+        {
+          "text": "que você consegue falar com um possível cliente amanhã.",
+          "start": 488.2800208333333,
+          "end": 490.7147708333333
+        },
+        {
+          "text": "Vamos transformar isso num plano de trinta dias.",
+          "start": 490.9147708333333,
+          "end": 493.36829166666666
+        }
+      ]
+    },
+    {
+      "sec": 10,
+      "para": 1,
+      "title": "Um mês para testar",
+      "text": "Na primeira semana, converse com cinco pessoas. Pergunte quando o problema aconteceu pela última vez, como resolveram e quanto tempo levou. Se a pessoa disser que sua ideia é ótima, agradeça e peça um exemplo concreto.",
+      "start": 493.69829166666665,
+      "end": 506.11389583333334,
+      "cues": [
+        {
+          "text": "Na primeira semana, converse com cinco pessoas.",
+          "start": 493.69829166666665,
+          "end": 496.47816666666665
+        },
+        {
+          "text": "Pergunte quando o problema aconteceu pela última vez, como resolveram",
+          "start": 496.67816666666664,
+          "end": 500.13060416666667
+        },
+        {
+          "text": "e quanto tempo levou.",
+          "start": 500.2506041666667,
+          "end": 501.3771458333333
+        },
+        {
+          "text": "Se a pessoa disser que sua ideia é ótima, agradeça e peça um exemplo concreto.",
+          "start": 501.57714583333336,
+          "end": 505.91389583333336
+        }
+      ]
+    },
+    {
+      "sec": 11,
+      "para": 0,
+      "title": "Uma proposta pequena",
+      "text": "Na segunda semana, monte uma amostra. Uma ficha, uma aula curta ou uma fotografia. Mostre o que vai entregar, quanto custa e em que dia fica pronto. Escreva também o que fica de fora.",
+      "start": 506.41389583333336,
+      "end": 517.1225416666666,
+      "cues": [
+        {
+          "text": "Na segunda semana, monte uma amostra.",
+          "start": 506.41389583333336,
+          "end": 508.5922708333333
+        },
+        {
+          "text": "Uma ficha, uma aula curta ou uma fotografia.",
+          "start": 508.79227083333336,
+          "end": 511.2476458333333
+        },
+        {
+          "text": "Mostre o que vai entregar, quanto custa e em que dia fica pronto.",
+          "start": 511.44764583333335,
+          "end": 514.7633958333333
+        },
+        {
+          "text": "Escreva também o que fica de fora.",
+          "start": 514.9633958333334,
+          "end": 516.9225416666667
+        }
+      ]
+    },
+    {
+      "sec": 11,
+      "para": 1,
+      "title": "Uma proposta pequena",
+      "text": "Evite o primeiro erro, comprar equipamento antes de descobrir se alguém quer o serviço. Uma demonstração simples pode revelar que o cliente precisa de outra coisa.",
+      "start": 517.2525416666666,
+      "end": 525.990125,
+      "cues": [
+        {
+          "text": "Evite o primeiro erro, comprar equipamento antes de descobrir",
+          "start": 517.2525416666666,
+          "end": 520.3674791666666
+        },
+        {
+          "text": "se alguém quer o serviço.",
+          "start": 520.4874791666666,
+          "end": 521.8035833333333
+        },
+        {
+          "text": "Uma demonstração simples pode revelar que o cliente precisa de outra coisa.",
+          "start": 522.0035833333334,
+          "end": 525.790125
+        }
+      ]
+    },
+    {
+      "sec": 12,
+      "para": 0,
+      "title": "A primeira entrega",
+      "text": "Na terceira semana, ofereça um piloto pago. Registre as horas desde a primeira mensagem até a última revisão. O segundo erro é cobrar por duas horas e trabalhar seis.",
+      "start": 526.290125,
+      "end": 535.9340625,
+      "cues": [
+        {
+          "text": "Na terceira semana, ofereça um piloto pago.",
+          "start": 526.290125,
+          "end": 528.8447916666667
+        },
+        {
+          "text": "Registre as horas desde a primeira mensagem até a última revisão.",
+          "start": 529.0447916666667,
+          "end": 532.4025833333334
+        },
+        {
+          "text": "O segundo erro é cobrar por duas horas e trabalhar seis.",
+          "start": 532.6025833333333,
+          "end": 535.7340625
+        }
+      ]
+    },
+    {
+      "sec": 12,
+      "para": 1,
+      "title": "A primeira entrega",
+      "text": "Se ninguém aceitar, pergunte qual foi o obstáculo. Preço, prazo ou falta de necessidade? Mude uma coisa por vez. Assim você consegue entender o que fez diferença.",
+      "start": 536.0640625,
+      "end": 545.2582083333333,
+      "cues": [
+        {
+          "text": "Se ninguém aceitar, pergunte qual foi o obstáculo.",
+          "start": 536.0640625,
+          "end": 538.7015833333334
+        },
+        {
+          "text": "Preço, prazo ou falta de necessidade?",
+          "start": 538.9015833333333,
+          "end": 540.9950625
+        },
+        {
+          "text": "Mude uma coisa por vez.",
+          "start": 541.1950625,
+          "end": 542.5930833333333
+        },
+        {
+          "text": "Assim você consegue entender o que fez diferença.",
+          "start": 542.7930833333334,
+          "end": 545.0582083333334
+        }
+      ]
+    },
+    {
+      "sec": 13,
+      "para": 0,
+      "title": "A decisão",
+      "text": "Nos últimos nove dias, some entradas, custos e horas. Pergunte ao cliente se contrataria de novo e por quê. Você pode repetir a oferta, ajustar ou parar.",
+      "start": 545.5582083333334,
+      "end": 554.7258958333333,
+      "cues": [
+        {
+          "text": "Nos últimos nove dias, some entradas, custos e horas.",
+          "start": 545.5582083333334,
+          "end": 548.8968541666667
+        },
+        {
+          "text": "Pergunte ao cliente se contrataria de novo e por quê.",
+          "start": 549.0968541666666,
+          "end": 551.8291041666666
+        },
+        {
+          "text": "Você pode repetir a oferta, ajustar ou parar.",
+          "start": 552.0291041666667,
+          "end": 554.5258958333334
+        }
+      ]
+    },
+    {
+      "sec": 13,
+      "para": 1,
+      "title": "A decisão",
+      "text": "O terceiro erro é contar com um dinheiro futuro como se já estivesse disponível. Se você recebeu uma indenização, separe no papel os compromissos da casa dos custos do teste. Se a decisão envolver aposentadoria ou contribuições, confira sua situação com um especialista antes de mudar qualquer coisa.",
+      "start": 554.8558958333333,
+      "end": 571.6631666666667,
+      "cues": [
+        {
+          "text": "O terceiro erro é contar com um dinheiro futuro como se já estivesse disponível.",
+          "start": 554.8558958333333,
+          "end": 559.1654791666666
+        },
+        {
+          "text": "Se você recebeu uma indenização,",
+          "start": 559.3654791666667,
+          "end": 561.1965
+        },
+        {
+          "text": "separe no papel os compromissos da casa dos custos do teste.",
+          "start": 561.3165,
+          "end": 564.4519791666667
+        },
+        {
+          "text": "Se a decisão envolver aposentadoria ou contribuições,",
+          "start": 564.6519791666667,
+          "end": 567.7051458333333
+        },
+        {
+          "text": "confira sua situação com um especialista antes de mudar qualquer coisa.",
+          "start": 567.8251458333333,
+          "end": 571.4631666666667
+        }
+      ]
+    },
+    {
+      "sec": 14,
+      "para": 0,
+      "title": "O que você percebe primeiro?",
+      "text": "No sábado seguinte, Ricardo entrou na padaria. Uma moça perguntou pelo bolo. Dessa vez, a atendente abriu a ficha e leu em voz alta. Chocolate, dois quilos, retirada às quatro. A cozinha já confirmou.",
+      "start": 571.9631666666667,
+      "end": 584.3222083333334,
+      "cues": [
+        {
+          "text": "No sábado seguinte, Ricardo entrou na padaria.",
+          "start": 571.9631666666667,
+          "end": 574.4818541666667
+        },
+        {
+          "text": "Uma moça perguntou pelo bolo.",
+          "start": 574.6818541666667,
+          "end": 576.4471666666667
+        },
+        {
+          "text": "Dessa vez, a atendente abriu a ficha e leu em voz alta.",
+          "start": 576.6471666666666,
+          "end": 579.705625
+        },
+        {
+          "text": "Chocolate, dois quilos, retirada às quatro.",
+          "start": 579.905625,
+          "end": 582.6362083333333
+        },
+        {
+          "text": "A cozinha já confirmou.",
+          "start": 582.8362083333334,
+          "end": 584.1222083333333
+        }
+      ]
+    },
+    {
+      "sec": 14,
+      "para": 1,
+      "title": "O que você percebe primeiro?",
+      "text": "Durante vinte e sete anos, Ricardo achou que só conferia pedidos. Naquela manhã, entendeu o que entregava. A tranquilidade de chegar à festa com o bolo.",
+      "start": 584.4522083333334,
+      "end": 593.3600833333334,
+      "cues": [
+        {
+          "text": "Durante vinte e sete anos, Ricardo achou que só conferia pedidos.",
+          "start": 584.4522083333334,
+          "end": 588.3816041666666
+        },
+        {
+          "text": "Naquela manhã, entendeu o que entregava.",
+          "start": 588.5816041666667,
+          "end": 590.5889583333334
+        },
+        {
+          "text": "A tranquilidade de chegar à festa com o bolo.",
+          "start": 590.7889583333333,
+          "end": 593.1600833333333
+        }
+      ]
+    },
+    {
+      "sec": 14,
+      "para": 2,
+      "title": "O que você percebe primeiro?",
+      "text": "E você? Complete nos comentários a frase, sempre me chamam pra resolver isso. Se quiser acompanhar mais histórias e contas como essas, inscreva-se no Mudança de Vida Hoje.",
+      "start": 593.4900833333334,
+      "end": 603.6607291666667,
+      "cues": [
+        {
+          "text": "E você?",
+          "start": 593.4900833333334,
+          "end": 594.3035625
+        },
+        {
+          "text": "Complete nos comentários a frase, sempre me chamam pra resolver isso.",
+          "start": 594.5035625,
+          "end": 597.9855625
+        },
+        {
+          "text": "Se quiser acompanhar mais histórias e contas como essas,",
+          "start": 598.1855625,
+          "end": 601.3640833333334
+        },
+        {
+          "text": "inscreva-se no Mudança de Vida Hoje.",
+          "start": 601.4840833333334,
+          "end": 603.4607291666666
+        }
+      ]
+    }
+  ],
+  "duration": 603.9607291666666,
+  "model_sha256": "75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc",
+  "settings": {
+    "speaker_id": null,
+    "length_scale": 1.03,
+    "noise_scale": 0.5,
+    "noise_w_scale": 0.333,
+    "normalize_audio": true,
+    "volume": 0.85,
+    "sentence_silence": 0
+  }
+}

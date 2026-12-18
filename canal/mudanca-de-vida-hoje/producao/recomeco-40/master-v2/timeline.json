@@ -1,0 +1,1072 @@
+[
+  {
+    "start": 0,
+    "end": 130,
+    "art": "factory",
+    "mode": "story",
+    "head": "História fictícia",
+    "sub": "O emprego acabou.",
+    "sec": 0,
+    "para": 0
+  },
+  {
+    "start": 130,
+    "end": 230,
+    "art": "order",
+    "mode": "wide",
+    "head": "História fictícia",
+    "sub": "O emprego acabou.",
+    "sec": 0,
+    "para": 0
+  },
+  {
+    "start": 230,
+    "end": 346,
+    "art": "order",
+    "mode": "wide",
+    "head": "O pedido desapareceu",
+    "sub": "Coração não é confirmação",
+    "sec": 0,
+    "para": 1
+  },
+  {
+    "start": 346,
+    "end": 458,
+    "art": "order",
+    "mode": "detail",
+    "head": "O pedido desapareceu",
+    "sub": "Coração não é confirmação",
+    "sec": 0,
+    "para": 1
+  },
+  {
+    "start": 458,
+    "end": 590,
+    "art": "factory",
+    "mode": "wide",
+    "head": "53 anos",
+    "sub": "27 anos de experiência",
+    "sec": 0,
+    "para": 2
+  },
+  {
+    "start": 590,
+    "end": 726,
+    "art": "factory",
+    "mode": "detail",
+    "head": "53 anos",
+    "sub": "27 anos de experiência",
+    "sec": 0,
+    "para": 2
+  },
+  {
+    "start": 726,
+    "end": 926,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "A pergunta",
+    "sub": "O que você resolve melhor?",
+    "sec": 0,
+    "para": 3
+  },
+  {
+    "start": 926,
+    "end": 1066,
+    "art": "factory",
+    "mode": "wide",
+    "head": "8 negócios",
+    "sub": "O último volta à padaria",
+    "sec": 0,
+    "para": 4
+  },
+  {
+    "start": 1066,
+    "end": 1176,
+    "art": "factory",
+    "mode": "card",
+    "head": "8 negócios",
+    "sub": "O último volta à padaria",
+    "sec": 0,
+    "para": 4
+  },
+  {
+    "start": 1176,
+    "end": 1333,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Três ativos",
+    "sub": "Experiência • contatos • reputação",
+    "sec": 1,
+    "para": 0
+  },
+  {
+    "start": 1333,
+    "end": 1439,
+    "art": "notebook",
+    "mode": "detail",
+    "head": "Três ativos",
+    "sub": "Experiência • contatos • reputação",
+    "sec": 1,
+    "para": 0
+  },
+  {
+    "start": 1439,
+    "end": 1593,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "A prova",
+    "sub": "Uma recomendação ou demonstração",
+    "sec": 1,
+    "para": 1
+  },
+  {
+    "start": 1593,
+    "end": 1738,
+    "art": "notebook",
+    "mode": "card",
+    "head": "A prova",
+    "sub": "Uma recomendação ou demonstração",
+    "sec": 1,
+    "para": 1
+  },
+  {
+    "start": 1738,
+    "end": 1892,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Três limites",
+    "sub": "Tempo • orçamento • esforço",
+    "sec": 1,
+    "para": 2
+  },
+  {
+    "start": 1892,
+    "end": 2046,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Três limites",
+    "sub": "Tempo • orçamento • esforço",
+    "sec": 1,
+    "para": 2
+  },
+  {
+    "start": 2046,
+    "end": 2205,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Exemplos simulados",
+    "sub": "Faturamento não é lucro",
+    "sec": 1,
+    "para": 3
+  },
+  {
+    "start": 2205,
+    "end": 2329,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Exemplos simulados",
+    "sub": "Faturamento não é lucro",
+    "sec": 1,
+    "para": 3
+  },
+  {
+    "start": 2329,
+    "end": 2464,
+    "art": "consulting",
+    "mode": "card",
+    "head": "8",
+    "sub": "Consultoria de processos",
+    "sec": 2,
+    "para": 0
+  },
+  {
+    "start": 2464,
+    "end": 2590,
+    "art": "consulting",
+    "mode": "detail",
+    "head": "8",
+    "sub": "Consultoria de processos",
+    "sec": 2,
+    "para": 0
+  },
+  {
+    "start": 2590,
+    "end": 2694,
+    "art": "consulting",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Observe uma rotina e entregue uma ficha",
+    "sec": 2,
+    "para": 1
+  },
+  {
+    "start": 2694,
+    "end": 2871,
+    "art": "consulting",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Observe uma rotina e entregue uma ficha",
+    "sec": 2,
+    "para": 1
+  },
+  {
+    "start": 2871,
+    "end": 3010,
+    "art": "consulting",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "2 × R$ 250 = R$ 500 | gastos R$ 50",
+    "sec": 2,
+    "para": 2
+  },
+  {
+    "start": 3010,
+    "end": 3134,
+    "art": "consulting",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "2 × R$ 250 = R$ 500 | gastos R$ 50",
+    "sec": 2,
+    "para": 2
+  },
+  {
+    "start": 3134,
+    "end": 3285,
+    "art": "consulting",
+    "mode": "wide",
+    "head": "Cuidado",
+    "sub": "Defina o fim do serviço",
+    "sec": 2,
+    "para": 3
+  },
+  {
+    "start": 3285,
+    "end": 3381,
+    "art": "consulting",
+    "mode": "card",
+    "head": "Cuidado",
+    "sub": "Defina o fim do serviço",
+    "sec": 2,
+    "para": 3
+  },
+  {
+    "start": 3381,
+    "end": 3454,
+    "art": "hosting",
+    "mode": "card",
+    "head": "7",
+    "sub": "Apoio a anfitriões",
+    "sec": 3,
+    "para": 0
+  },
+  {
+    "start": 3454,
+    "end": 3608,
+    "art": "hosting",
+    "mode": "detail",
+    "head": "7",
+    "sub": "Apoio a anfitriões",
+    "sec": 3,
+    "para": 0
+  },
+  {
+    "start": 3608,
+    "end": 3748,
+    "art": "hosting",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Demonstração com o proprietário",
+    "sec": 3,
+    "para": 1
+  },
+  {
+    "start": 3748,
+    "end": 3880,
+    "art": "hosting",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Demonstração com o proprietário",
+    "sec": 3,
+    "para": 1
+  },
+  {
+    "start": 3880,
+    "end": 4051,
+    "art": "hosting",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "4 × R$ 90 = R$ 360 | gastos R$ 80",
+    "sec": 3,
+    "para": 2
+  },
+  {
+    "start": 4051,
+    "end": 4156,
+    "art": "hosting",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "4 × R$ 90 = R$ 360 | gastos R$ 80",
+    "sec": 3,
+    "para": 2
+  },
+  {
+    "start": 4156,
+    "end": 4295,
+    "art": "hosting",
+    "mode": "wide",
+    "head": "Cuidado",
+    "sub": "Horário, chaves e despesas",
+    "sec": 3,
+    "para": 3
+  },
+  {
+    "start": 4295,
+    "end": 4410,
+    "art": "hosting",
+    "mode": "card",
+    "head": "Cuidado",
+    "sub": "Horário, chaves e despesas",
+    "sec": 3,
+    "para": 3
+  },
+  {
+    "start": 4410,
+    "end": 4537,
+    "art": "fabric",
+    "mode": "card",
+    "head": "6",
+    "sub": "Representação comercial",
+    "sec": 4,
+    "para": 0
+  },
+  {
+    "start": 4537,
+    "end": 4705,
+    "art": "fabric",
+    "mode": "detail",
+    "head": "6",
+    "sub": "Representação comercial",
+    "sec": 4,
+    "para": 0
+  },
+  {
+    "start": 4705,
+    "end": 4864,
+    "art": "fabric",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Fabricante • confirme registro no Core",
+    "sec": 4,
+    "para": 1
+  },
+  {
+    "start": 4864,
+    "end": 4942,
+    "art": "fabric",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Fabricante • confirme registro no Core",
+    "sec": 4,
+    "para": 1
+  },
+  {
+    "start": 4942,
+    "end": 5093,
+    "art": "fabric",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "5% de R$ 6.000 = R$ 300 | visitas R$ 120",
+    "sec": 4,
+    "para": 2
+  },
+  {
+    "start": 5093,
+    "end": 5305,
+    "art": "fabric",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "5% de R$ 6.000 = R$ 300 | visitas R$ 120",
+    "sec": 4,
+    "para": 2
+  },
+  {
+    "start": 5305,
+    "end": 5474,
+    "art": "fabric",
+    "mode": "card",
+    "head": "Cuidado",
+    "sub": "Quando a comissão é paga?",
+    "sec": 4,
+    "para": 3
+  },
+  {
+    "start": 5474,
+    "end": 5610,
+    "art": "organize",
+    "mode": "card",
+    "head": "5",
+    "sub": "Organização residencial",
+    "sec": 5,
+    "para": 0
+  },
+  {
+    "start": 5610,
+    "end": 5695,
+    "art": "organize",
+    "mode": "detail",
+    "head": "5",
+    "sub": "Organização residencial",
+    "sec": 5,
+    "para": 0
+  },
+  {
+    "start": 5695,
+    "end": 5830,
+    "art": "organize",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Teste um único armário",
+    "sec": 5,
+    "para": 1
+  },
+  {
+    "start": 5830,
+    "end": 5986,
+    "art": "organize",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Teste um único armário",
+    "sec": 5,
+    "para": 1
+  },
+  {
+    "start": 5986,
+    "end": 6133,
+    "art": "organize",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "R$ 240 | gastos R$ 40",
+    "sec": 5,
+    "para": 2
+  },
+  {
+    "start": 6133,
+    "end": 6269,
+    "art": "organize",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "R$ 240 | gastos R$ 40",
+    "sec": 5,
+    "para": 2
+  },
+  {
+    "start": 6269,
+    "end": 6417,
+    "art": "organize",
+    "mode": "wide",
+    "head": "Cuidado",
+    "sub": "Privacidade e autorização",
+    "sec": 5,
+    "para": 3
+  },
+  {
+    "start": 6417,
+    "end": 6507,
+    "art": "organize",
+    "mode": "card",
+    "head": "Cuidado",
+    "sub": "Privacidade e autorização",
+    "sec": 5,
+    "para": 3
+  },
+  {
+    "start": 6507,
+    "end": 6663,
+    "art": "food",
+    "mode": "card",
+    "head": "4",
+    "sub": "Comida por encomenda",
+    "sec": 6,
+    "para": 0
+  },
+  {
+    "start": 6663,
+    "end": 6757,
+    "art": "food",
+    "mode": "detail",
+    "head": "4",
+    "sub": "Comida por encomenda",
+    "sec": 6,
+    "para": 0
+  },
+  {
+    "start": 6757,
+    "end": 6903,
+    "art": "food",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Confirme pedidos e regras sanitárias",
+    "sec": 6,
+    "para": 1
+  },
+  {
+    "start": 6903,
+    "end": 7032,
+    "art": "food",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Confirme pedidos e regras sanitárias",
+    "sec": 6,
+    "para": 1
+  },
+  {
+    "start": 7032,
+    "end": 7127,
+    "art": "food",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "20 × R$ 12 = R$ 240 | R$ 110 de insumos",
+    "sec": 6,
+    "para": 2
+  },
+  {
+    "start": 7127,
+    "end": 7325,
+    "art": "food",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "20 × R$ 12 = R$ 240 | R$ 110 de insumos",
+    "sec": 6,
+    "para": 2
+  },
+  {
+    "start": 7325,
+    "end": 7452,
+    "art": "food",
+    "mode": "wide",
+    "head": "Cinco vendas a menos",
+    "sub": "15 × R$ 12 − R$ 110 = R$ 70*",
+    "sec": 6,
+    "para": 3
+  },
+  {
+    "start": 7452,
+    "end": 7591,
+    "art": "food",
+    "mode": "card",
+    "head": "Cinco vendas a menos",
+    "sub": "15 × R$ 12 − R$ 110 = R$ 70*",
+    "sec": 6,
+    "para": 3
+  },
+  {
+    "start": 7591,
+    "end": 7802,
+    "art": "class",
+    "mode": "card",
+    "head": "3",
+    "sub": "Oficinas práticas",
+    "sec": 7,
+    "para": 0
+  },
+  {
+    "start": 7802,
+    "end": 7933,
+    "art": "class",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Uma aula, uma tarefa concreta",
+    "sec": 7,
+    "para": 1
+  },
+  {
+    "start": 7933,
+    "end": 8032,
+    "art": "class",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Uma aula, uma tarefa concreta",
+    "sec": 7,
+    "para": 1
+  },
+  {
+    "start": 8032,
+    "end": 8185,
+    "art": "class",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "6 × R$ 45 = R$ 270 | material R$ 30",
+    "sec": 7,
+    "para": 2
+  },
+  {
+    "start": 8185,
+    "end": 8312,
+    "art": "class",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "6 × R$ 45 = R$ 270 | material R$ 30",
+    "sec": 7,
+    "para": 2
+  },
+  {
+    "start": 8312,
+    "end": 8478,
+    "art": "class",
+    "mode": "wide",
+    "head": "Cuidado",
+    "sub": "Mínimo de inscritos e cancelamento",
+    "sec": 7,
+    "para": 3
+  },
+  {
+    "start": 8478,
+    "end": 8566,
+    "art": "class",
+    "mode": "card",
+    "head": "Cuidado",
+    "sub": "Mínimo de inscritos e cancelamento",
+    "sec": 7,
+    "para": 3
+  },
+  {
+    "start": 8566,
+    "end": 8706,
+    "art": "mug",
+    "mode": "card",
+    "head": "2",
+    "sub": "Catálogo digital",
+    "sec": 8,
+    "para": 0
+  },
+  {
+    "start": 8706,
+    "end": 8820,
+    "art": "mug",
+    "mode": "detail",
+    "head": "2",
+    "sub": "Catálogo digital",
+    "sec": 8,
+    "para": 0
+  },
+  {
+    "start": 8820,
+    "end": 8993,
+    "art": "mug",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Uma foto, medidas e dúvidas reais",
+    "sec": 8,
+    "para": 1
+  },
+  {
+    "start": 8993,
+    "end": 9117,
+    "art": "mug",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Uma foto, medidas e dúvidas reais",
+    "sec": 8,
+    "para": 1
+  },
+  {
+    "start": 9117,
+    "end": 9236,
+    "art": "mug",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "10 produtos: R$ 300 | gastos R$ 60",
+    "sec": 8,
+    "para": 2
+  },
+  {
+    "start": 9236,
+    "end": 9411,
+    "art": "mug",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "10 produtos: R$ 300 | gastos R$ 60",
+    "sec": 8,
+    "para": 2
+  },
+  {
+    "start": 9411,
+    "end": 9603,
+    "art": "mug",
+    "mode": "card",
+    "head": "Uma pergunta que vende",
+    "sub": "O que o cliente ainda precisa saber?",
+    "sec": 8,
+    "para": 3
+  },
+  {
+    "start": 9603,
+    "end": 9758,
+    "art": "notebook",
+    "mode": "card",
+    "head": "1",
+    "sub": "Atendimento com inteligência artificial",
+    "sec": 9,
+    "para": 0
+  },
+  {
+    "start": 9758,
+    "end": 9908,
+    "art": "notebook",
+    "mode": "detail",
+    "head": "1",
+    "sub": "Atendimento com inteligência artificial",
+    "sec": 9,
+    "para": 0
+  },
+  {
+    "start": 9908,
+    "end": 10039,
+    "art": "order",
+    "mode": "wide",
+    "head": "Recebido ≠ confirmado",
+    "sub": "Um coração não garante uma encomenda",
+    "sec": 9,
+    "para": 1
+  },
+  {
+    "start": 10039,
+    "end": 10146,
+    "art": "order",
+    "mode": "card",
+    "head": "Recebido ≠ confirmado",
+    "sub": "Um coração não garante uma encomenda",
+    "sec": 9,
+    "para": 1
+  },
+  {
+    "start": 10146,
+    "end": 10284,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Confirmação humana",
+    "sub": "Sabor • tamanho • data • horário • capacidade",
+    "sec": 9,
+    "para": 2
+  },
+  {
+    "start": 10284,
+    "end": 10446,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Confirmação humana",
+    "sub": "Sabor • tamanho • data • horário • capacidade",
+    "sec": 9,
+    "para": 2
+  },
+  {
+    "start": 10446,
+    "end": 10606,
+    "art": "ai",
+    "mode": "wide",
+    "head": "Demonstração fictícia",
+    "sub": "Rascunho → revisão → confirmação",
+    "sec": 9,
+    "para": 3
+  },
+  {
+    "start": 10606,
+    "end": 10751,
+    "art": "ai",
+    "mode": "card",
+    "head": "Demonstração fictícia",
+    "sub": "Rascunho → revisão → confirmação",
+    "sec": 9,
+    "para": 3
+  },
+  {
+    "start": 10751,
+    "end": 10851,
+    "art": "ai",
+    "mode": "wide",
+    "head": "Primeiro cliente",
+    "sub": "Teste com três conversas fictícias",
+    "sec": 9,
+    "para": 4
+  },
+  {
+    "start": 10851,
+    "end": 11034,
+    "art": "ai",
+    "mode": "card",
+    "head": "Primeiro cliente",
+    "sub": "Teste com três conversas fictícias",
+    "sec": 9,
+    "para": 4
+  },
+  {
+    "start": 11034,
+    "end": 11152,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Exemplo ilustrativo",
+    "sub": "Implantação R$ 400 | ferramentas R$ 100/mês",
+    "sec": 9,
+    "para": 5
+  },
+  {
+    "start": 11152,
+    "end": 11286,
+    "art": "notebook",
+    "mode": "detail",
+    "head": "Exemplo ilustrativo",
+    "sub": "Implantação R$ 400 | ferramentas R$ 100/mês",
+    "sec": 9,
+    "para": 5
+  },
+  {
+    "start": 11286,
+    "end": 11386,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Exemplo ilustrativo",
+    "sub": "Implantação R$ 400 | ferramentas R$ 100/mês",
+    "sec": 9,
+    "para": 5
+  },
+  {
+    "start": 11386,
+    "end": 11515,
+    "art": "consulting",
+    "mode": "wide",
+    "head": "O verdadeiro serviço",
+    "sub": "Uma ficha de confirmação",
+    "sec": 9,
+    "para": 6
+  },
+  {
+    "start": 11515,
+    "end": 11640,
+    "art": "consulting",
+    "mode": "card",
+    "head": "O verdadeiro serviço",
+    "sub": "Uma ficha de confirmação",
+    "sec": 9,
+    "para": 6
+  },
+  {
+    "start": 11640,
+    "end": 11849,
+    "art": "notebook",
+    "mode": "card",
+    "head": "30 dias",
+    "sub": "Escolha um problema que você conhece",
+    "sec": 10,
+    "para": 0
+  },
+  {
+    "start": 11849,
+    "end": 12003,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Dias 1–7",
+    "sub": "Converse com cinco pessoas",
+    "sec": 10,
+    "para": 1
+  },
+  {
+    "start": 12003,
+    "end": 12154,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Dias 1–7",
+    "sub": "Converse com cinco pessoas",
+    "sec": 10,
+    "para": 1
+  },
+  {
+    "start": 12154,
+    "end": 12270,
+    "art": "consulting",
+    "mode": "card",
+    "head": "Dias 8–14",
+    "sub": "Mostre uma amostra e um preço",
+    "sec": 11,
+    "para": 0
+  },
+  {
+    "start": 12270,
+    "end": 12414,
+    "art": "consulting",
+    "mode": "detail",
+    "head": "Dias 8–14",
+    "sub": "Mostre uma amostra e um preço",
+    "sec": 11,
+    "para": 0
+  },
+  {
+    "start": 12414,
+    "end": 12523,
+    "art": "consulting",
+    "mode": "wide",
+    "head": "Erro 1",
+    "sub": "Comprar equipamento antes de validar",
+    "sec": 11,
+    "para": 1
+  },
+  {
+    "start": 12523,
+    "end": 12631,
+    "art": "consulting",
+    "mode": "card",
+    "head": "Erro 1",
+    "sub": "Comprar equipamento antes de validar",
+    "sec": 11,
+    "para": 1
+  },
+  {
+    "start": 12631,
+    "end": 12778,
+    "art": "delivery",
+    "mode": "card",
+    "head": "Dias 15–21",
+    "sub": "Faça um piloto pago",
+    "sec": 12,
+    "para": 0
+  },
+  {
+    "start": 12778,
+    "end": 12866,
+    "art": "delivery",
+    "mode": "detail",
+    "head": "Dias 15–21",
+    "sub": "Faça um piloto pago",
+    "sec": 12,
+    "para": 0
+  },
+  {
+    "start": 12866,
+    "end": 12984,
+    "art": "delivery",
+    "mode": "wide",
+    "head": "Erro 2",
+    "sub": "Subestimar as horas de trabalho",
+    "sec": 12,
+    "para": 1
+  },
+  {
+    "start": 12984,
+    "end": 13093,
+    "art": "delivery",
+    "mode": "card",
+    "head": "Erro 2",
+    "sub": "Subestimar as horas de trabalho",
+    "sec": 12,
+    "para": 1
+  },
+  {
+    "start": 13093,
+    "end": 13244,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Dias 22–30",
+    "sub": "Some custos, receitas e horas",
+    "sec": 13,
+    "para": 0
+  },
+  {
+    "start": 13244,
+    "end": 13317,
+    "art": "notebook",
+    "mode": "detail",
+    "head": "Dias 22–30",
+    "sub": "Some custos, receitas e horas",
+    "sec": 13,
+    "para": 0
+  },
+  {
+    "start": 13317,
+    "end": 13469,
+    "art": "notebook",
+    "mode": "wide",
+    "head": "Erro 3",
+    "sub": "Contar com dinheiro futuro",
+    "sec": 13,
+    "para": 1
+  },
+  {
+    "start": 13469,
+    "end": 13625,
+    "art": "notebook",
+    "mode": "detail",
+    "head": "Erro 3",
+    "sub": "Contar com dinheiro futuro",
+    "sec": 13,
+    "para": 1
+  },
+  {
+    "start": 13625,
+    "end": 13727,
+    "art": "notebook",
+    "mode": "card",
+    "head": "Erro 3",
+    "sub": "Contar com dinheiro futuro",
+    "sec": 13,
+    "para": 1
+  },
+  {
+    "start": 13727,
+    "end": 13835,
+    "art": "delivery",
+    "mode": "wide",
+    "head": "O bolo está confirmado",
+    "sub": "Chocolate • 2 kg • retirada às 16h",
+    "sec": 14,
+    "para": 0
+  },
+  {
+    "start": 13835,
+    "end": 14027,
+    "art": "delivery",
+    "mode": "detail",
+    "head": "O bolo está confirmado",
+    "sub": "Chocolate • 2 kg • retirada às 16h",
+    "sec": 14,
+    "para": 0
+  },
+  {
+    "start": 14027,
+    "end": 14121,
+    "art": "delivery",
+    "mode": "wide",
+    "head": "27 anos de experiência",
+    "sub": "O valor era a tranquilidade",
+    "sec": 14,
+    "para": 1
+  },
+  {
+    "start": 14121,
+    "end": 14244,
+    "art": "delivery",
+    "mode": "detail",
+    "head": "27 anos de experiência",
+    "sub": "O valor era a tranquilidade",
+    "sec": 14,
+    "para": 1
+  },
+  {
+    "start": 14244,
+    "end": 14352,
+    "art": "portrait",
+    "mode": "wide",
+    "head": "Sua vez",
+    "sub": "Sempre me chamam pra resolver…",
+    "sec": 14,
+    "para": 2
+  },
+  {
+    "start": 14352,
+    "end": 14495,
+    "art": "portrait",
+    "mode": "end",
+    "head": "Sua vez",
+    "sub": "Sempre me chamam pra resolver…",
+    "sec": 14,
+    "para": 2
+  }
+]

@@ -1,0 +1,17 @@
+[
+{"art":"factory","cards":[["História fictícia","O emprego acabou."],["O pedido desapareceu","Coração não é confirmação"],["53 anos","27 anos de experiência"],["A pergunta","O que você resolve melhor?"],["8 negócios","O último volta à padaria"]]},
+{"art":"notebook","cards":[["Três ativos","Experiência • contatos • reputação"],["A prova","Uma recomendação ou demonstração"],["Três limites","Tempo • orçamento • esforço"],["Exemplos simulados","Faturamento não é lucro"]]},
+{"art":"consulting","cards":[["8","Consultoria de processos"],["Primeiro cliente","Observe uma rotina e entregue uma ficha"],["Exemplo ilustrativo","2 × R$ 250 = R$ 500 | gastos R$ 50"],["Cuidado","Defina o fim do serviço"]]},
+{"art":"hosting","cards":[["7","Apoio a anfitriões"],["Primeiro cliente","Demonstração com o proprietário"],["Exemplo ilustrativo","4 × R$ 90 = R$ 360 | gastos R$ 80"],["Cuidado","Horário, chaves e despesas"]]},
+{"art":"fabric","cards":[["6","Representação comercial"],["Primeiro cliente","Fabricante • confirme registro no Core"],["Exemplo ilustrativo","5% de R$ 6.000 = R$ 300 | visitas R$ 120"],["Cuidado","Quando a comissão é paga?"]]},
+{"art":"organize","cards":[["5","Organização residencial"],["Primeiro cliente","Teste um único armário"],["Exemplo ilustrativo","R$ 240 | gastos R$ 40"],["Cuidado","Privacidade e autorização"]]},
+{"art":"food","cards":[["4","Comida por encomenda"],["Primeiro cliente","Confirme pedidos e regras sanitárias"],["Exemplo ilustrativo","20 × R$ 12 = R$ 240 | R$ 110 de insumos"],["Cinco vendas a menos","15 × R$ 12 − R$ 110 = R$ 70*"]]},
+{"art":"class","cards":[["3","Oficinas práticas"],["Primeiro cliente","Uma aula, uma tarefa concreta"],["Exemplo ilustrativo","6 × R$ 45 = R$ 270 | material R$ 30"],["Cuidado","Mínimo de inscritos e cancelamento"]]},
+{"art":"mug","cards":[["2","Catálogo digital"],["Primeiro cliente","Uma foto, medidas e dúvidas reais"],["Exemplo ilustrativo","10 produtos: R$ 300 | gastos R$ 60"],["Uma pergunta que vende","O que o cliente ainda precisa saber?"]]},
+{"art":"notebook","cards":[["1","Atendimento com inteligência artificial"],["Recebido ≠ confirmado","Um coração não garante uma encomenda"],["Confirmação humana","Sabor • tamanho • data • horário • capacidade"],["Demonstração fictícia","Rascunho → revisão → confirmação"],["Primeiro cliente","Teste com três conversas fictícias"],["Exemplo ilustrativo","Implantação R$ 400 | ferramentas R$ 100/mês"],["O verdadeiro serviço","Uma ficha de confirmação"]]},
+{"art":"notebook","cards":[["30 dias","Escolha um problema que você conhece"],["Dias 1–7","Converse com cinco pessoas"]]},
+{"art":"consulting","cards":[["Dias 8–14","Mostre uma amostra e um preço"],["Erro 1","Comprar equipamento antes de validar"]]},
+{"art":"delivery","cards":[["Dias 15–21","Faça um piloto pago"],["Erro 2","Subestimar as horas de trabalho"]]},
+{"art":"notebook","cards":[["Dias 22–30","Some custos, receitas e horas"],["Erro 3","Contar com dinheiro futuro"]]},
+{"art":"delivery","cards":[["O bolo está confirmado","Chocolate • 2 kg • retirada às 16h"],["27 anos de experiência","O valor era a tranquilidade"],["Sua vez","Sempre me chamam pra resolver…"]]}
+]

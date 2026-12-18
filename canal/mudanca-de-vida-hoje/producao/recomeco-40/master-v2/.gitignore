@@ -1,0 +1,10 @@
+*.pcm
+*.wav
+*.mp4
+*.flac
+clips-*/
+piper-runtime/
+model/*.onnx
+model/*.onnx.json
+__pycache__/
+*.log
