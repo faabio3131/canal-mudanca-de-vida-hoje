@@ -1,0 +1,18 @@
+{
+  "episodio_id": "teste-001",
+  "titulo": "Teste de formato — Mudança de Vida Hoje",
+  "formato": "9:16",
+  "resolucao": "720p",
+  "cenas": [
+    {
+      "cena_id": "cena-01",
+      "duracao_segundos": 6,
+      "prompt_visual": "Aquarela cinematográfica: pessoa simples acorda cedo, abre a janela da cozinha e a luz da manhã entra; copo de água e fruta na mesa, clima de recomeço prático.",
+      "fala": "Sua mudança de vida começa hoje, com um passo simples.",
+      "audio_ambiente": "Pássaros ao fundo e sons suaves da casa acordando",
+      "camera": "Plano médio, câmera lenta se aproximando da janela",
+      "referencias_imagem": [],
+      "estender_da_anterior": false
+    }
+  ]
+}
